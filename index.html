@@ -35,7 +35,11 @@ a{color:var(--accent)}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* header */
-.mast{padding:28px 0 8px}
+.mast{padding:28px 0 8px;position:relative}
+.lang{position:absolute;right:0;top:24px;display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--paper)}
+.lang button{border:0;background:none;font:12px var(--mono);padding:6px 11px;color:var(--ink3);cursor:pointer}
+.lang button.on{background:var(--ink);color:var(--paper)}
+.soon{font-size:12.5px;color:var(--ink3);background:var(--chip);border-radius:8px;padding:8px 11px;margin:12px 0}
 .mast .kicker{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--ink3);text-transform:uppercase}
 .mast h1{font-family:var(--serif);font-weight:900;font-size:34px;line-height:1.15;margin:6px 0 4px;letter-spacing:.02em}
 .mast h1 span{color:var(--accent)}
@@ -94,6 +98,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .it .body b{background:linear-gradient(transparent 62%,var(--accent-soft) 62%)}
 .it .str{font-size:13px;background:var(--chip);border-radius:8px;padding:7px 10px;margin-top:4px}
 .it .str::before{content:"评估 · ";font-family:var(--mono);font-size:11px;color:var(--ink3)}
+html[lang=en] .it .str::before{content:"Verdict · "}
 .it .eg{background:var(--chip);border-radius:8px;padding:8px 10px}
 .it .use{border-left:2px solid var(--accent);padding-left:10px}
 .it .lab{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--ink3);display:block;margin-top:8px}
@@ -167,14 +172,43 @@ nav.bn a.on{color:var(--accent)}
 <body>
 <main id="app" class="wrap"><div class="empty">加载中…</div></main>
 <nav class="bn"><div class="in">
-  <a href="#home" data-v="home"><i>册</i>手册</a>
-  <a href="#concepts" data-v="concepts"><i>概</i>概念库</a>
-  <a href="#craft" data-v="craft"><i>文</i>表达库</a>
+  <a href="#home" data-v="home"><i>册</i><span data-l="navH">手册</span></a>
+  <a href="#concepts" data-v="concepts"><i>概</i><span data-l="navC">概念库</span></a>
+  <a href="#craft" data-v="craft"><i>文</i><span data-l="navX">表达库</span></a>
 </div></nav>
 <script>
 (function(){
 const app=document.getElementById('app');
-const S={catalog:null,entries:{},filter:'全部',q:'',tab:{} ,craftFilter:'全部'};
+const S={catalog:null,entries:{},en:{},filter:'*',q:'',tab:{} ,craftFilter:'*'};
+const L10N={
+ zh:{navH:'手册',navC:'概念库',navX:'表达库',kicker:'Field Notes · 每周收集',h1:'观点<span>手册</span>',stats:(a,b,c)=>`${a} 篇 · ${b} 个概念 · ${c} 种表达方式`,search:'搜索观点、概念、人名…',all:'全部',read:'已读',none:'没有匹配的内容',homeNote:'每周发来新内容后，这里会多出一篇；概念库和表达库会自动汇总所有篇目，内容多了以后再按主题重新分类。',
+  back:'‹ 返回',notFound:'找不到这篇',more:'展开完整摘要 ›',less:'收起摘要 ‹',tabs:{handbook:'手册',viewpoints:'观点',thinking:'思考',derived:'衍生',expression:'表达',concepts:'概念'},src:'来源与说明 ›',orig:t=>`原${t} ↗`,vp:'观点',q:'问题',tapC:'点概念看解释',
+  use:'我可以怎么用',eg:'原文怎么做',why:'为什么有效',from:'出自',want:'想练',
+  cK:'Concepts',cH:'概念<span>库</span>',cStats:n=>`${n} 个概念，按学科分组 · 点一个看解释`,
+  xK:'Craft of Expression',xH:'表达<span>库</span>',xStats:'从每篇内容里学到的表达方式。点 ☆ 标记想练的。',starred:'★ 想练',noStar:'还没有标记想练的表达方式',loading:'加载中…',fail:'数据加载失败，请刷新重试。',soon:''},
+ en:{navH:'Notes',navC:'Concepts',navX:'Craft',kicker:'Field Notes · Weekly',h1:'Idea<span>book</span>',stats:(a,b,c)=>`${a} pieces · ${b} concepts · ${c} techniques`,search:'Search ideas, concepts, people…',all:'All',read:'Read',none:'Nothing matches',homeNote:'A new piece appears here each week. The Concepts and Craft libraries gather everything automatically.',
+  back:'‹ Back',notFound:'Piece not found',more:'Full summary ›',less:'Hide summary ‹',tabs:{handbook:'Notes',viewpoints:'Claims',thinking:'Thinking',derived:'Spin-offs',expression:'Craft',concepts:'Concepts'},src:'Source & notes ›',orig:t=>`Original ${t} ↗`,vp:'Claim',q:'Question',tapC:'Tap a concept to read about it',
+  use:'How I can use it',eg:'How the source does it',why:'Why it works',from:'From',want:'Want to practise',
+  cK:'Concepts',cH:'Concept<span>s</span>',cStats:n=>`${n} concepts grouped by field · tap one to read`,
+  xK:'Craft of Expression',xH:'Craft<span> library</span>',xStats:'Techniques of expression learned from each piece. Tap ☆ to mark ones to practise.',starred:'★ To practise',noStar:'Nothing marked yet',loading:'Loading…',fail:'Could not load data. Please refresh.',soon:'English version coming soon — showing the Chinese original.'}
+};
+S.lang=(()=>{try{return JSON.parse(localStorage.getItem('gd_lang'))||'zh'}catch(e){return 'zh'}})();
+const t=k=>L10N[S.lang][k];
+const EN=()=>S.lang==='en';
+const has=id=>!!S.en[id];
+const E=id=>EN()&&S.en[id]?S.en[id]:S.entries[id];
+const TT=e=>e?(e.display_title||e.title_zh):'';
+async function loadEn(){
+  await Promise.all(S.catalog.entries.filter(m=>m.en&&!S.en[m.id]).map(async m=>{try{const x=await fetch('data/en/'+m.id+'.json',{cache:'no-cache'});if(x.ok)S.en[m.id]=await x.json()}catch(err){}}));
+}
+async function setLang(l){
+  S.lang=l;try{localStorage.setItem('gd_lang',JSON.stringify(l))}catch(e){}
+  document.documentElement.lang=l==='en'?'en':'zh-CN';
+  if(l==='en')await loadEn();
+  S.filter='*';S.craftFilter='*';
+  document.querySelectorAll('[data-l]').forEach(x=>x.textContent=t(x.dataset.l));
+  route();
+}
 const store={
   get(k,d){try{const v=localStorage.getItem('gd_'+k);return v?JSON.parse(v):d}catch(e){return d}},
   set(k,v){try{localStorage.setItem('gd_'+k,JSON.stringify(v))}catch(e){}}
@@ -190,102 +224,105 @@ async function load(){
     await Promise.all(S.catalog.entries.map(async e=>{
       try{const x=await fetch(e.file,{cache:'no-cache'});S.entries[e.id]=await x.json()}catch(err){}
     }));
-  }catch(err){app.innerHTML='<div class="empty">数据加载失败，请刷新重试。</div>';return}
-  route();
+  }catch(err){app.innerHTML=`<div class="empty">${t('fail')}</div>`;return}
+  await setLang(S.lang);
   if('serviceWorker' in navigator)
-    navigator.serviceWorker.ready.then(reg=>reg.active&&reg.active.postMessage({type:'prefetch',urls:['data/catalog.json',...S.catalog.entries.map(e=>e.file)]})).catch(()=>{});
+    navigator.serviceWorker.ready.then(reg=>reg.active&&reg.active.postMessage({type:'prefetch',urls:['data/catalog.json',...S.catalog.entries.map(e=>e.file),...S.catalog.entries.filter(e=>e.en).map(e=>'data/en/'+e.id+'.json')]})).catch(()=>{});
 }
-function allConcepts(){const out=[];S.catalog.entries.forEach(m=>{const e=S.entries[m.id];(e&&e.concepts||[]).forEach(c=>out.push({...c,_id:m.id,_t:m.title_zh}))});return out}
-function allCraft(){const out=[];S.catalog.entries.forEach(m=>{const e=S.entries[m.id];(e&&e.expression||[]).forEach((c,i)=>out.push({...c,_id:m.id,_t:m.title_zh,_k:m.id+':'+i}))});return out}
+function allConcepts(){const out=[];S.catalog.entries.forEach(m=>{const e=E(m.id);(e&&e.concepts||[]).forEach(c=>out.push({...c,_id:m.id,_t:TT(e)}))});return out}
+function allCraft(){const out=[];S.catalog.entries.forEach(m=>{const e=E(m.id);(e&&e.expression||[]).forEach((c,i)=>out.push({...c,_id:m.id,_t:TT(e),_k:m.id+':'+i}))});return out}
 
 function setNav(v){document.querySelectorAll('nav.bn a').forEach(a=>a.classList.toggle('on',a.dataset.v===v))}
 
 function home(){
   setNav('home');
-  const es=[...S.catalog.entries].map((e,i)=>[e,i]).sort((a,b)=>b[0].added.localeCompare(a[0].added)||a[1]-b[1]).map(x=>x[0]);
-  const cats=['全部',...new Set(es.map(e=>e.category))];
-  const tags=[...new Set(es.flatMap(e=>e.tags))];
+  const es=[...S.catalog.entries].map((m,i)=>[m,i]).sort((a,b)=>b[0].added.localeCompare(a[0].added)||a[1]-b[1]).map(x=>({m:x[0],e:E(x[0].id)||{}}));
+  const cat=x=>x.e.category||x.m.category, tg=x=>x.e.tags||x.m.tags||[];
+  const cats=[...new Set(es.map(cat))];
+  const tags=[...new Set(es.flatMap(tg))].filter(x=>!cats.includes(x));
   const read=store.get('read',{});
   const q=S.q.trim().toLowerCase();
-  const list=es.filter(e=>{
-    if(S.filter!=='全部' && e.category!==S.filter && !e.tags.includes(S.filter))return false;
+  const list=es.filter(x=>{
+    if(S.filter!=='*' && cat(x)!==S.filter && !tg(x).includes(S.filter))return false;
     if(!q)return true;
-    const full=S.entries[e.id];
-    return JSON.stringify(full||e).toLowerCase().includes(q);
+    return JSON.stringify(x.e).toLowerCase().includes(q);
   });
   const nC=allConcepts().length,nX=allCraft().length;
+  const chip=(v,l)=>`<button class="chip ${S.filter===v?'on':''}" data-f="${esc(v)}">${esc(l)}</button>`;
   app.innerHTML=`
   <header class="mast">
-    <div class="kicker">Field Notes · 每周收集</div>
-    <h1>观点<span>手册</span></h1>
-    <div class="stats">${es.length} 篇 · ${nC} 个概念 · ${nX} 种表达方式</div>
+    <div class="lang"><button data-lang="zh" class="${EN()?'':'on'}">中</button><button data-lang="en" class="${EN()?'on':''}">EN</button></div>
+    <div class="kicker">${t('kicker')}</div>
+    <h1>${t('h1')}</h1>
+    <div class="stats">${t('stats')(es.length,nC,nX)}</div>
   </header>
-  <input class="search" id="q" type="search" placeholder="搜索观点、概念、人名…" value="${esc(S.q)}">
-  <div class="chips">${[...cats,...tags.filter(t=>!cats.includes(t))].map(c=>`<button class="chip ${S.filter===c?'on':''}" data-f="${esc(c)}">${esc(c)}</button>`).join('')}</div>
-  ${list.length?list.map(e=>`
-    <a class="card" href="#e-${esc(e.id)}">
-      ${read[e.id]?'<span class="readdot">已读</span>':''}
-      <div class="meta"><span class="cat">${esc(e.category)}</span><span>${esc(e.added)}</span></div>
-      <h2>${esc(e.title_zh)}</h2>
-      <p>${esc(e.one||e.summary)}</p>
-    </a>`).join(''):'<div class="empty">没有匹配的内容</div>'}
-  <div class="note">每周发来新内容后，这里会多出一篇；概念库和表达库会自动汇总所有篇目，内容多了以后再按主题重新分类。</div>`;
+  <input class="search" id="q" type="search" placeholder="${t('search')}" value="${esc(S.q)}">
+  <div class="chips">${chip('*',t('all'))}${[...cats,...tags].map(c=>chip(c,c)).join('')}</div>
+  ${list.length?list.map(({m,e})=>`
+    <a class="card" href="#e-${esc(m.id)}">
+      ${read[m.id]?`<span class="readdot">${t('read')}</span>`:''}
+      <div class="meta"><span class="cat">${esc(e.category||m.category)}</span><span>${esc(m.added)}</span></div>
+      <h2>${esc(TT(e)||m.title_zh)}</h2>
+      <p>${esc(e.one||m.one||m.summary)}</p>
+    </a>`).join(''):`<div class="empty">${t('none')}</div>`}
+  <div class="note">${t('homeNote')}</div>`;
   const qi=document.getElementById('q');
   qi.addEventListener('input',()=>{S.q=qi.value;const pos=qi.selectionStart;home();const n=document.getElementById('q');n.focus();try{n.setSelectionRange(pos,pos)}catch(e){}});
   app.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{S.filter=b.dataset.f;home()});
+  app.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{if(b.dataset.lang!==S.lang)setLang(b.dataset.lang)});
 }
 
-const TABS=[['handbook','手册'],['viewpoints','观点'],['thinking','思考'],['derived','衍生'],['expression','表达'],['concepts','概念']];
+const TABS=['handbook','viewpoints','thinking','derived','expression','concepts'];
 function entry(id){
   setNav('home');
-  const e=S.entries[id];
-  if(!e){app.innerHTML='<div class="empty">找不到这篇</div>';return}
+  const e=E(id);
+  if(!e){app.innerHTML=`<div class="empty">${t('notFound')}</div>`;return}
   const read=store.get('read',{});read[id]=1;store.set('read',read);
   const tab=S.tab[id]||'handbook';
   const s=e.source||{};
   app.innerHTML=`
-  <div class="topbar"><a class="back" href="#home">‹ 返回</a></div>
+  <div class="topbar"><a class="back" href="#home">${t('back')}</a></div>${EN()&&!has(id)?`<div class="soon">${t('soon')}</div>`:''}
   <div class="ehead">
     <div style="font-family:var(--mono);font-size:11px;color:var(--ink3)"><span style="color:var(--accent)">${esc(e.category)}</span> · ${esc(s.type)} · ${esc(s.added)}</div>
-    <h1>${esc(e.title_zh)}</h1>
+    <h1>${esc(TT(e))}</h1>
   </div>
   <div class="core">${esc(e.one||e.tldr)}</div>
-  ${e.one?`<button class="more" id="moreBtn">展开完整摘要 ›</button>
+  ${e.one?`<button class="more" id="moreBtn">${t('more')}</button>
   <div class="fold" id="moreBox"><div class="tldr">${md(e.tldr)}</div>
   ${(e.golden_lines||[]).length?`<div class="gold">${e.golden_lines.map(g=>`<div>${esc(g)}</div>`).join('')}</div>`:''}</div>`:''}
-  <div class="tabs">${TABS.map(([k,n])=>`<button class="tab ${tab===k?'on':''}" data-t="${k}">${n}<small>${(e[k]||[]).length}</small></button>`).join('')}</div>
+  <div class="tabs">${TABS.map(k=>`<button class="tab ${tab===k?'on':''}" data-t="${k}">${t('tabs')[k]}<small>${(e[k]||[]).length}</small></button>`).join('')}</div>
   <div id="pane">${pane(e,tab)}</div>
-  <details class="srcbox"><summary>来源与说明 ›</summary>
-    <div class="note"><b>${esc(e.title)}</b><br>${esc(s.channel||s.author)}${s.url?` · <a href="${esc(s.url)}" target="_blank" rel="noopener">原${esc(s.type)} ↗</a>`:''}${s.note?'<br><br>'+esc(s.note).replace(/\n/g,'<br>'):''}</div>
+  <details class="srcbox"><summary>${t('src')}</summary>
+    <div class="note"><b>${esc(e.title)}</b><br>${esc(s.channel||s.author)}${s.url?` · <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(t('orig')(s.type))}</a>`:''}${s.note?'<br><br>'+esc(s.note).replace(/\n/g,'<br>'):''}</div>
   </details>`;
   app.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{S.tab[id]=b.dataset.t;S.open=!!document.getElementById('moreBox')?.classList.contains('on');const y=scrollY;entry(id);scrollTo(0,y)});
   const mb=document.getElementById('moreBtn');
-  if(mb){const box=document.getElementById('moreBox');if(S.open){box.classList.add('on');mb.textContent='收起摘要 ‹'}
-    mb.onclick=()=>{const on=box.classList.toggle('on');S.open=on;mb.textContent=on?'收起摘要 ‹':'展开完整摘要 ›'}}
+  if(mb){const box=document.getElementById('moreBox');if(S.open){box.classList.add('on');mb.textContent=t('less')}
+    mb.onclick=()=>{const on=box.classList.toggle('on');S.open=on;mb.textContent=on?t('less'):t('more')}}
   bindStars();bindConcepts();
 }
 function pane(e,tab){
   const L=e[tab]||[];
   const it=(head,body)=>`<details class="it"><summary>${head}</summary><div class="body">${body}</div></details>`;
   if(tab==='handbook')return L.map(h=>it(`<span class="lab2">${esc(h.heading)}</span><div class="k">${esc(h.key||h.heading)}</div>`,paras(h.body))).join('');
-  if(tab==='viewpoints')return L.map((v,i)=>it(`<span class="lab2">观点 ${String(i+1).padStart(2,'0')}</span><div class="t">${esc(v.claim)}</div>`,`<p>${md(v.support)}</p>${v.strength?`<div class="str">${esc(v.strength)}</div>`:''}`)).join('');
-  if(tab==='thinking')return L.map((t,i)=>it(`<span class="lab2">问题 ${i+1}</span><div class="t">${esc(t.q)}</div>`,paras(t.a))).join('');
+  if(tab==='viewpoints')return L.map((v,i)=>it(`<span class="lab2">${t('vp')} ${String(i+1).padStart(2,'0')}</span><div class="t">${esc(v.claim)}</div>`,`<p>${md(v.support)}</p>${v.strength?`<div class="str">${esc(v.strength)}</div>`:''}`)).join('');
+  if(tab==='thinking')return L.map((t,i)=>it(`<span class="lab2">${t('q')} ${i+1}</span><div class="t">${esc(t.q)}</div>`,paras(t.a))).join('');
   if(tab==='derived')return L.map(d=>it(`<div class="t">${esc(d.title)}</div>`,paras(d.body))).join('');
   if(tab==='expression')return L.map((x,i)=>exCard({...x,_k:e.id+':'+i},false)).join('');
-  if(tab==='concepts')return `<div class="cg">${L.map(c=>cpt(c,false)).join('')}</div><div class="note">点概念看解释</div>`;
+  if(tab==='concepts')return `<div class="cg">${L.map(c=>cpt(c,false)).join('')}</div><div class="note">${t('tapC')}</div>`;
   return '';
 }
 function exCard(x,showFrom){
   const st=store.get('stars',{});
   return `<details class="it rel"><summary>
-    <button class="star ${st[x._k]?'on':''}" data-s="${esc(x._k)}" aria-label="想练">${st[x._k]?'★':'☆'}</button>
+    <button class="star ${st[x._k]?'on':''}" data-s="${esc(x._k)}" aria-label="${t('want')}">${st[x._k]?'★':'☆'}</button>
     <div class="t" style="padding-right:30px">${esc(x.technique)}</div>
     ${showFrom?`<div class="from" style="margin-top:4px">${esc(x._t)}</div>`:''}
   </summary><div class="body">
-    <span class="lab">我可以怎么用</span><div class="use">${md(x.use)}</div>
-    <span class="lab">原文怎么做</span><div class="eg">${md(x.example)}</div>
-    <span class="lab">为什么有效</span><div>${md(x.why)}</div>
-    ${showFrom?`<div class="from">出自 · <a href="#e-${esc(x._id)}">${esc(x._t)}</a></div>`:''}
+    <span class="lab">${t('use')}</span><div class="use">${md(x.use)}</div>
+    <span class="lab">${t('eg')}</span><div class="eg">${md(x.example)}</div>
+    <span class="lab">${t('why')}</span><div>${md(x.why)}</div>
+    ${showFrom?`<div class="from">${t('from')} · <a href="#e-${esc(x._id)}">${esc(x._t)}</a></div>`:''}
   </div></details>`;
 }
 function cpt(c,showFrom){
@@ -299,7 +336,7 @@ function openSheet(c,btn){
   let bg=document.getElementById('sbg'),sh=document.getElementById('sh');
   if(!bg){bg=document.createElement('div');bg.id='sbg';bg.className='sheetbg';sh=document.createElement('div');sh.id='sh';sh.className='sheet';document.body.append(bg,sh);bg.onclick=closeSheet}
   document.querySelectorAll('.cn.on').forEach(x=>x.classList.remove('on'));btn&&btn.classList.add('on');
-  sh.innerHTML=`<div class="grab"></div>${c.field?`<div class="fld">${esc(c.field)}</div>`:''}<div class="nm">${esc(c.name)}</div>${c.en&&c.en!==c.name?`<div class="en">${esc(c.en)}</div>`:''}<div class="g">${esc(c.gist)}</div><div class="who">${esc(c.who||'')}${c.year?' · '+esc(c.year):''}</div>${c._sf?`<div class="from">出自 · <a href="#e-${esc(c._id)}">${esc(c._t)}</a></div>`:''}`;
+  sh.innerHTML=`<div class="grab"></div>${c.field?`<div class="fld">${esc(c.field)}</div>`:''}<div class="nm">${esc(c.name)}</div>${c.en&&c.en!==c.name?`<div class="en">${esc(c.en)}</div>`:''}<div class="g">${esc(c.gist)}</div><div class="who">${esc(c.who||'')}${c.year?' · '+esc(c.year):''}</div>${c._sf?`<div class="from">${t('from')} · <a href="#e-${esc(c._id)}">${esc(c._t)}</a></div>`:''}`;
   sh.querySelectorAll('a').forEach(a=>a.onclick=closeSheet);
   requestAnimationFrame(()=>{bg.classList.add('on');sh.classList.add('on')});
 }
@@ -312,7 +349,7 @@ function concepts(){
   const cs=allConcepts();
   const by={};cs.forEach(c=>{(by[c.field]=by[c.field]||[]).push(c)});
   const fields=Object.keys(by).sort((a,b)=>by[b].length-by[a].length);
-  app.innerHTML=`<header class="mast"><div class="kicker">Concepts</div><h1>概念<span>库</span></h1><div class="stats">${cs.length} 个概念，按学科分组 · 点一个看解释</div></header>
+  app.innerHTML=`<header class="mast"><div class="kicker">${t('cK')}</div><h1>${t('cH')}</h1><div class="stats">${t('cStats')(cs.length)}</div></header>
   ${fields.map(f=>`<div class="grp">${esc(f)} · ${by[f].length}</div><div class="cg">${by[f].map(c=>cpt(c,true)).join('')}</div>`).join('')}`;
   bindConcepts();
 }
@@ -321,10 +358,10 @@ function craft(){
   const st=store.get('stars',{});
   let xs=allCraft();
   const nStar=xs.filter(x=>st[x._k]).length;
-  if(S.craftFilter==='想练')xs=xs.filter(x=>st[x._k]);
-  app.innerHTML=`<header class="mast"><div class="kicker">Craft of Expression</div><h1>表达<span>库</span></h1><div class="stats">从每篇内容里学到的表达方式。点 ☆ 标记想练的。</div></header>
-  <div class="chips"><button class="chip ${S.craftFilter==='全部'?'on':''}" data-c="全部">全部 ${allCraft().length}</button><button class="chip ${S.craftFilter==='想练'?'on':''}" data-c="想练">★ 想练 ${nStar}</button></div>
-  ${xs.length?xs.map(x=>exCard(x,true)).join(''):'<div class="empty">还没有标记想练的表达方式</div>'}`;
+  if(S.craftFilter==='star')xs=xs.filter(x=>st[x._k]);
+  app.innerHTML=`<header class="mast"><div class="kicker">${t('xK')}</div><h1>${t('xH')}</h1><div class="stats">${t('xStats')}</div></header>
+  <div class="chips"><button class="chip ${S.craftFilter==='*'?'on':''}" data-c="*">${t('all')} ${allCraft().length}</button><button class="chip ${S.craftFilter==='star'?'on':''}" data-c="star">${t('starred')} ${nStar}</button></div>
+  ${xs.length?xs.map(x=>exCard(x,true)).join(''):`<div class="empty">${t('noStar')}</div>`}`;
   app.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{S.craftFilter=b.dataset.c;craft()});
   bindStars();
 }
