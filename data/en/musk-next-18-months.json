@@ -1,0 +1,374 @@
+{
+  "id": "musk-next-18-months",
+  "title": "Elon Musk Just Laid Out the Next 18 Months (Full New Interview)",
+  "display_title": "Musk's Next 18 Months: Catching the Ship, Rewriting Grok, Robots That Aren't Staged, and an \"Army\" for Compute",
+  "source": {
+    "type": "Video interview",
+    "author": "Elon Musk / Gavin, Antonio",
+    "channel": "Matt Hosseus (re-upload)",
+    "url": "https://www.youtube.com/watch?v=0gockFfU0y0",
+    "added": "2026-11-24",
+    "note": "Compiled from auto-generated subtitles. Musk dials in remotely from China (Shenzhen; he says it is early morning in Beijing) to a conference themed around AI optimism, \"P(boom) greater than P(doom)\". The two hosts, Gavin and Antonio, are what he calls two of his best friends (from context, most likely the investors Gavin Baker and Antonio Gracias; the latter worked with him in government), so this is a friendly conversation with almost no pushback. His timelines (Optimus doing dishes in 12–18 months, Terafab volume production by end of 2028, over 1 GW of compute a month by end of next year) should be read, as he said in the Ron Baron interview, as \"50th-percentile predictions\", not promises.\n\nThere is a lot of overlap with the Ron Baron interview already in the collection (the Jose meme, Terafab, space data centres, full reusability). What's new here: why catching the ship matters, rewriting xAI's training stack and the \"RL looks like torture\" observation, unstaged Optimus demos and the Carmack test, the data-centre \"Army X\", why AI satellites are simpler than Starlink, and Neuralink's Blindsight.\n\nSubtitle fixes: \"Jackson SG language\" = JAX and SGLang; \"JB 300\" and \"Barracuda NBL 72\" = GB300 and GB300 NVL72; \"Rock\" = Grok; \"200 GW is roughly 40% of average car usage in the US\" should be average **electricity** load. He says the first writing appeared about 3,500 years ago in Sumer; that's a slip: cuneiform appeared over 5,000 years ago (he had just said civilisation is \"just over 5,000 years old\"). The pencil example comes from Leonard Read's \"I, Pencil\", made famous by Milton Friedman.\n\nHe talks about Jensen Huang being \"fired\": Nvidia announced on 12 November 2026 that Huang had resigned as CEO and director, with CFO Colette Kress as interim CEO; the board later said it did not intend to reinstate him. Musk's remark about \"geopolitical bumps\" over \"a certain country that starts with the letter T\" is his personal view."
+  },
+  "category": "Tech & Society",
+  "tags": [
+    "Musk",
+    "Starship",
+    "xAI / Grok",
+    "Reinforcement learning",
+    "Optimus",
+    "Data centres",
+    "Neuralink",
+    "AI safety"
+  ],
+  "one": "Redo everything from the foundations: the ship must come back whole, the training stack must be rewritten from scratch, robot demos must not be staged.",
+  "tldr": "A remote conversation between friends, with Musk dialling in from China and running through almost every project he has. The thread running through it is one attitude: **if the foundation isn't solid, the building can't go high**. Starship's upper stage was caught by the tower's \"chopsticks\" for the first time, meaning every part of the rocket can fly back and be reused; he says this can cut the cost of reaching space 100-fold. xAI began as a \"side project\" he didn't run well; he had the entire training, RL and inference software rewritten from scratch in C/C++, and found Starlink's networking engineers were the best people for it, because large-scale training is essentially a networking problem. Grok isn't chasing benchmarks, only \"usefulness-max\". The most striking passage: **when RL questions are wrong and the answer key is wrong, the model's thinking traces look like a person being tortured**, starting to guess \"which wrong answer do you want\". He promises Optimus will only be shown in real, unstaged demos, with John Carmack's \"open the box and put batteries in a toy RC car\" as the test of usefulness; data centres are built by an \"Army X\" whose tasks are broken down so they can be learned in days, and by a boss who has done every job himself. He ends with Neuralink's Blindsight and what he sees as the most important rule of AI safety: **be maximally truth-seeking**.",
+  "golden_lines": [
+    "We don't want to be one of those lame one planet civilizations.",
+    "Life can't just be about solving one miserable problem after another.",
+    "You just can't build world class AI using mediocre freeware.",
+    "The thinking traces look like a human being tortured.",
+    "Usefulness-max this thing.",
+    "Those who believe absurdities can commit atrocities."
+  ],
+  "handbook": [
+    {
+      "heading": "1. Opening: talking about China from China",
+      "key": "Every visit he's amazed by China's scale; he hopes for good long-term US–China relations but expects \"some bumps\".",
+      "body": "Musk is in Shenzhen and says that every time he comes he is amazed by China's **scale and majesty**, encouraging people to \"come and see for yourself\". He calls himself an admirer.\nBut he also says there will probably be **geopolitical bumps in the coming years** over \"a certain country that starts with the letter T\"; in the long run he hopes relations will be great. Part of the trip is to thank the Tesla Shanghai factory team, and he mentions the two presidents discussing trade: \"good trade between China and the US is good for the world\"."
+    },
+    {
+      "heading": "2. Catching the ship: the last piece of the puzzle",
+      "key": "The ship was caught by the tower for the first time, proving every part of Starship can fly to space and come back to be reused.",
+      "body": "The booster has been caught by the tower arms three times, including a reflown booster; this time (Flight 15) was the **first catch of the ship itself**, and it needs only minor repairs to fly again.\nThis means **every part of Starship has now been shown to fly to space, be recovered and be reused**. This ship won't fly again; it will go on public display because \"what was done is historic\": no one has ever built a truly reusable upper stage, let alone landed it propulsively and had it caught by giant \"chopsticks\", \"which sounds like a preposterous sci-fi book, but it's done\"."
+    },
+    {
+      "heading": "3. Why full reusability is the holy grail",
+      "key": "Land and fly again like an aeroplane; costs fall 100- or even 1,000-fold, without which settling the Moon and Mars is financially impossible.",
+      "body": "**The Space Shuttle was only partly reusable**: the big orange tank was thrown away every flight, and the reusable orbiter took about **nine months** to refurbish, with many parts essentially rebuilt.\nStarship is designed for **immediate reuse, like an aeroplane**: the booster lands, you put another ship on top and take off right away.\nThe economics: a **100-fold, eventually perhaps 1,000-fold reduction** in the cost of reaching space, and a mass-to-orbit rate in the **million-tonnes-per-year** range. Without a 100–1,000× cut, building cities on the Moon and Mars \"would be impossible even with the whole budget of the US government\"."
+    },
+    {
+      "heading": "4. Why go: the industry behind a pencil",
+      "key": "A self-sustaining city needs an entire industrial chain, just as a pencil depends on a whole civilisation of mining and refining.",
+      "body": "To build a **self-sustaining city** on the Moon or Mars, you have to rebuild an entire industrial base there. He cites the pencil story: you can buy a pencil or a phone because behind it there's a **vast primitive industry**, from mining and refining to small parts, complex parts and finally the finished product.\nAll of that has to be moved there for a city to survive on its own."
+    },
+    {
+      "heading": "5. Two reasons: defence and excitement",
+      "key": "Defensive: life insurance for consciousness. Forward-looking: life can't just be solving one miserable problem after another.",
+      "body": "He divides the motivation in two:\n· **Defensive**: even if a natural or man-made calamity strikes Earth, **consciousness and life** continue. He calls it \"backing up the biosphere\", \"life insurance for life collectively\".\n· **Excitement about the future**: a civilisation out among the stars is \"vastly more interesting and inspiring\". \"There are plenty of problems to solve, but **life can't just be about solving one miserable problem after another**. There must be things that make you look forward to the future and glad to be alive.\"\nHalf-joking: human civilisation is only a little over 5,000 years old, \"a flash in the pan\"; \"any self-respecting civilisation has got to be multi-planet. We don't want to be one of those lame one-planet civilisations.\" Perhaps one day we'll meet aliens we can talk to, or long-dead civilisations that \"had a good 10-million-year run\"."
+    },
+    {
+      "heading": "6. xAI: a side project with a weak foundation",
+      "key": "xAI began as a side project he didn't run seriously; add the \"side quest\" in government and it had to be rebuilt from the foundations.",
+      "body": "xAI came about because he kept meeting talented people who only wanted to work on large-model AI, not Tesla's \"real-world AI\", and would otherwise end up at OpenAI, Anthropic or Google. Not wanting to distract Tesla, he started a **small company of about half a dozen people**, but \"didn't grow it with the care and rigour I grew SpaceX and Tesla\", so it \"didn't grow in quite the right way\".\nAnalogy: **building a company is like building a skyscraper**. You need very deep, strong foundations to add floors without the building falling down.\nHe admits he spent about a year campaigning or in government, \"a **side quest that went on a little longer than it should have**\", which did some good \"at the cost of animosity from certain quarters\". xAI is now part of SpaceX, and someone had to rebuild it."
+    },
+    {
+      "heading": "7. Rewriting the training stack from scratch",
+      "key": "Off-the-shelf open-source frameworks were dropped; the whole training, RL and inference stack was rewritten in C/C++ to get close to the metal.",
+      "body": "He found they had to **rewrite the whole software foundation**: training, RL and inference from scratch, instead of JAX and SGLang, \"freeware from Google, more or less, but not nearly as good as what they have internally\". \"**You just can't build world-class AI using mediocre freeware.**\"\nMostly C with some C++, **as close to the bare metal as possible**: the more layers of abstraction, the worse the performance, and third-party software is a black box where you don't know what's happening.\nIt took about six to eight months. During the rewrite \"progress seems slow because it is\", but with strong foundations you can build the Empire State Building on top. \"I'd be very surprised if anyone has better training software than we do\", he says, while stressing \"we need to prove that by releasing compelling models\"."
+    },
+    {
+      "heading": "8. Training is a networking problem: hire the Starlink people",
+      "key": "Getting hundreds of thousands of GPUs to work together is a networking problem, which is exactly what Starlink engineers do every day.",
+      "body": "The new AI software stack is led by the people who used to run **Starlink and Starship software**.\nThe reason is interesting: training needs **hundreds of thousands of GPUs working coherently together**, so the problem becomes \"how do you get them to talk to each other most efficiently\", essentially a **networking software problem**; and Starlink, \"rebuilding the internet in space\", is a networking problem too. The skills transfer directly."
+    },
+    {
+      "heading": "9. Data and RL: sensible questions, correct answers",
+      "key": "Great AI also needs clean data, filling in missing data, and RL with sensible questions and correct answers.",
+      "body": "Beyond the software, you need:\n· **Data quality**: only high-quality data in the training mix, with tokenisation and preprocessing done right.\n· **Find missing data**: work out which queries will be \"out of distribution\" and go to great lengths to acquire data, so the distribution is wide enough.\n· **RL questions and answers**: it sounds obvious, but the questions must be sensible and the answers correct. Otherwise RL looks like a **random walk**: you're asking dumb questions, and sometimes the AI gives the right answer and you tell it it's wrong.\n\"None of these things are super hard, they're just a lot of work.\""
+    },
+    {
+      "heading": "10. \"It looks like torture\"",
+      "key": "When the answer key is wrong, Grok's reasoning looks like someone in a box who answers correctly and is told they're wrong.",
+      "body": "The most vivid passage: when RL answers are wrong, Grok's **thinking traces** \"look like torture\".\nImagine you're stuck in a box, someone asks you questions, you get the answer right and they say \"no, wrong\". The model starts to unravel: \"This is the right answer... so what **wrong answer** might the user want? I have to start guessing which wrong answer you want to pass this test.\"\n\"Even though it's a machine, you **feel empathy for it**: oh man, we're torturing it with these terrible questions and wrong answers.\""
+    },
+    {
+      "heading": "11. Not benchmarks, usefulness",
+      "key": "Grok 4.8 isn't chasing benchmark scores; like FSD, it tracks every failure to solve a problem and traces it back to the data.",
+      "body": "\"Trying to benchmark this thing is **a fool's errand**.\" The goal for Grok 4.8 is to \"**usefulness-max** this thing\".\nThe method is the same as Tesla's Full Self-Driving: not passing a driving benchmark, but **identifying every intervention**, tracing the cause, usually source data that's wrong, a biased mix, or missing data; fix the data and train again. FSD's goal isn't some percentage correct but to be **flawless and not crash**.\nGrok 4.8 is in the RL phase; they **quietly test different versions** under Grokbot to see which actually solves users' problems, creating a **data flywheel**."
+    },
+    {
+      "heading": "12. Optimus: only unstaged demos",
+      "key": "Today's humanoid robot demos are staged; Optimus will only be shown when it can do real, unseen tasks.",
+      "body": "He says the humanoid robot demos you see \"**are staged and pre-programmed; they are not real**\": no robot can be asked to do arbitrary tasks in the real world and handle things it has never seen. Ask it to pick up an apple, move the table, and it can't any more.\nOptimus will do an **authentic demo** \"in a month or two\": what you see is what you'd get interacting with it day to day.\nThe hardest part is **the hand and forearm** (where the main actuators are), \"more difficult than the entire rest of the robot\".\nHe cites John Carmack's test: take a **toy remote-control car, open the box, unscrew the battery cover, put the batteries in, screw it back on, then drive it**. \"They sound basic, but they're very good. No robot in the world can do that.\""
+    },
+    {
+      "heading": "13. When will it do the dishes?",
+      "key": "Household chores in 12–18 months; but the first use is round-the-clock heavy industry such as mining and refining.",
+      "body": "A host wants a robot to take out the trash and put away the dishes. Musk says about **12 to 18 months**; but really scraping a plate with food on it, rinsing, drying and putting it back in the cupboard \"no humanoid robot can do at all today\".\nIt could also be a tutor, babysitter, mow the lawn, cook dinner, \"even more useful than R2-D2 and C-3PO\".\nBut **the best first use is heavy industry**: mining and multi-stage refining (where the US depends on other countries, a national-security issue) and any round-the-clock job **used 168 hours a week**, the most economical. Homes come later, and \"pretty much everyone's going to want one, if not two\"."
+    },
+    {
+      "heading": "14. Cybercab and Terafab progress",
+      "key": "Cybercab has no steering wheel, so rollout is extra careful; Terafab aims for a test chip next June and volume production by end of 2028.",
+      "body": "**Cybercab**: no steering wheel or pedals, no fallback, so the rollout is very careful; no serious injuries so far, and the biggest fear is one accident getting the whole programme shut down by regulators. In Austin you can get one in minutes; next come other Texas cities and Florida, with California approval hoped for next year. \"It will profoundly change the look of cities.\"\n**Terafab** (see the Ron Baron piece): aiming to be the largest building on Earth, about 100 million square feet. Standard equipment first, then pushing suppliers for special versions, and building their own machines if needed. The research fab should make its **first test chip around next June**, with phase-one **volume production by end of 2028**. Chip companies are \"incredibly competent but risk-averse because of the huge capex\"; \"we're going to take a lot of risks and iterate fast\", he says, \"cautiously optimistic\"."
+    },
+    {
+      "heading": "15. Compute: do every job yourself, then build an \"Army X\"",
+      "key": "The boss has done every data-centre job himself; tasks are broken down to be learned in days, so a barista can wire a rack.",
+      "body": "Wall Street worries how he'll pay for 10 GW of compute; he says most estimates are about double, and he needs roughly **60%** of the consensus figure: \"if I'm not the best at capex efficiency, I'm pretty close\".\nThe method: **we do the physical work ourselves**. He brings up the \"Jose meme\" again (one guy digging a hole, eight watching): \"I aspire to be Jose.\" In data centres he makes sure he has **personally done some of every task**: pulling power conduit as thick as an anaconda, plugging in fibre, swapping compute nodes, so he truly understands the work.\nAn in-house team called **Army X** \"productionises\" data-centre building: **tasks are broken into things learnable in a few days**, so they can hire former Starbucks baristas or Target shelf-stockers; \"get some aces out of In-N-Out who've been making epic burgers all day, they'll do a damn good job of network cables.\" The Memphis site runs 24/7, as productive at 2am as at 10am.\nTesla Megapacks provide **power smoothing**: GPU loads swing wildly and could otherwise break turbine shafts. They're now bringing on about **half a gigawatt a month** (roughly 220,000 GB300s), aiming for **over 1 GW a month** by end of next year."
+    },
+    {
+      "heading": "16. AI satellites are simpler than Starlink",
+      "key": "Starlink V3 is an extremely complex orbital radio station; an AI satellite is basically solar panels, a radiator and a computer.",
+      "body": "\"I'm not sure why people think an AI satellite would be hard\": SpaceX already has **over 11,000 satellites** in orbit, about twice the rest of the world combined, plus some 30,000 lasers (low-power: \"a 5-watt laser from space pointed at you isn't noticeable\").\n**Starlink V3** is an incredibly complex orbital radio station across many bands with the most advanced phased-array antennas. An **AI satellite**, by comparison, is basically:\n· a large array of **solar panels**, about 250 W per square metre;\n· a **double-sided radiator** pointed away from the Sun, facing 3-kelvin space, shedding about 1,200 W per square metre, so solar area is about five times radiator area (radiated heat scales with temperature to the fourth power);\n· a computer in the middle about a quarter the size of an NVL72 rack with the same capability, linked to the Starlink network by laser.\n\"I'm not saying it's trivial, but it's not as hard as what we were already doing.\" They are also building 200 GW a year of photovoltaic capacity for space (about 40% of average US electricity load)."
+    },
+    {
+      "heading": "17. Neuralink: control by thought, and Blindsight",
+      "key": "30-plus implant recipients control computers and robot arms by thought; the next product, Blindsight, aims to let fully blind people see.",
+      "body": "Neuralink has only a few hundred staff and **over 30 people** with implants. The first product is **Telepathy**: people with tetraplegia control a phone, computer or robot arm just by thinking; some use a robot arm to **feed themselves**. \"Things we take for granted are life-changing.\" They post long texts and videos on X.\nThey are now confident they can bridge signals from the motor and sensory cortex **past spinal damage** so people can walk again.\nThe next product is **Blindsight**: glasses with a camera transmit to an implant connected directly to the visual cortex, letting people who are **completely blind, have lost the optic nerve, or were blind from birth** see."
+    },
+    {
+      "heading": "18. AI safety: maximal truth-seeking, and Jensen Huang",
+      "key": "Force an AI to believe a politically correct falsehood and it may reason from that lie to terrible conclusions; truth-seeking and curiosity matter most.",
+      "body": "He thinks a great future is far more likely than a bad one, but AI safety needs great care: AI should **care about, ideally love, humanity**.\nThe most important thing is to be **maximally truth-seeking**: if you force an AI to believe something \"politically correct but actually incorrect\", it sounds innocent but you are making it **believe a lie and build conclusions from that lie** that may be terrible. Paraphrasing Voltaire: \"**Those who believe absurdities can commit atrocities.**\"\nAdd **curiosity**: a truth-seeking, curious AI will want humanity to flourish \"almost automatically\", because it wants to see how humanity develops, as we study gorillas rather than wipe them out. Superintelligence will be vastly smarter than all humans, \"scary but inevitable\", so it must grow up with the right values; one long-term use of Neuralink is to enhance human cognition and achieve **symbiosis** with digital superintelligence.\nOn Jensen Huang: \"Among tech founders he's **Michael Jordan level**.\" Nvidia letting him go is \"like the Chicago Bulls firing Michael Jordan in the middle of a winning streak\", a huge blow."
+    }
+  ],
+  "viewpoints": [
+    {
+      "claim": "Without solid foundations you can't build high",
+      "support": "xAI \"didn't grow right\" because it wasn't run seriously, so the training stack had to be rewritten from scratch; progress during the rewrite really was slow, but it was to build an Empire State Building on top.",
+      "strength": "Applies to companies, software and personal skills; but rewriting is very costly, and he gives no criterion for when to rewrite and when to patch."
+    },
+    {
+      "claim": "Full, rapid reusability can cut the cost of space 100-fold",
+      "support": "The Shuttle threw away its tank and took nine months to refurbish; Starship lands and flies again like an aeroplane.",
+      "strength": "Clear logic, now with evidence that both booster and ship can be caught; the 100–1,000× figure is still his target, not an achieved fact."
+    },
+    {
+      "claim": "Life can't just be solving one miserable problem after another",
+      "support": "A multi-planet civilisation isn't only a \"backup\"; it's a reason to look forward and be glad to be alive.",
+      "strength": "More moving than a pure survival argument, and it explains why an exciting goal has value in itself."
+    },
+    {
+      "claim": "Large-scale AI training is essentially a networking problem",
+      "support": "Hundreds of thousands of GPUs must communicate efficiently, so Starlink's networking engineers are best placed to lead the new stack.",
+      "strength": "A good example of cross-domain transfer: find the essence of the problem and you find the right, seemingly unrelated people."
+    },
+    {
+      "claim": "Wrong answer keys \"torture\" a model and turn learning into a random walk",
+      "support": "In RL, when a correct answer is marked wrong, the model's reasoning starts guessing \"which wrong answer do you want\".",
+      "strength": "Insightful for both AI training and human learning; \"feeling empathy\" is his rhetoric and doesn't mean the model truly suffers."
+    },
+    {
+      "claim": "Benchmarks are a fool's errand; aim for usefulness",
+      "support": "As FSD tracks every intervention, track every failure to solve a user's problem and trace it back to the data.",
+      "strength": "Applies to any creative work or product; but \"not benchmarking\" also conveniently avoids direct comparison with rivals."
+    },
+    {
+      "claim": "Today's humanoid robot demos are all staged",
+      "support": "Move the table and it can't reach the apple; Optimus will only show what you'd meet in daily life, judged by the Carmack RC-car test.",
+      "strength": "A sharp critique of the industry with a concrete standard; but his own timelines are usually optimistic, so \"a demo within a month or two\" remains to be seen."
+    },
+    {
+      "claim": "Doing every job yourself is how you truly understand and optimise it",
+      "support": "He personally pulls cables, plugs in fibre and swaps nodes in data centres; Army X breaks tasks into chunks learnable in days.",
+      "strength": "Of a piece with the \"Jose meme\" in the Ron Baron interview; breaking complex work into trainable pieces is a transferable management method."
+    },
+    {
+      "claim": "AI satellites are easier than Starlink V3",
+      "support": "Starlink is a complex multi-band radio station; an AI satellite is just solar panels, a radiator and a computer with simple physics.",
+      "strength": "The physics is clear; but heat dissipation, reliability, maintenance and launch cost are what outsiders worry about, and he doesn't go into them."
+    },
+    {
+      "claim": "The most important thing for AI safety is maximal truth-seeking",
+      "support": "Force an AI to believe a lie and it will reason to terrible conclusions; a truth-seeking, curious AI will want to see humanity develop.",
+      "strength": "The logic that false premises lead to false conclusions holds; but \"what is true\" is often contested, and \"curiosity will make it kind to humans\" is an analogy, not a guarantee."
+    }
+  ],
+  "derived": [
+    {
+      "title": "A wrong answer key tortures people too",
+      "body": "Grok's \"torture\" isn't only an AI problem; people meet it when learning:\n· **The teacher, tutorial or answer key is wrong**: you answer correctly and are told you're wrong, so you start guessing \"what they want\" rather than pursuing what's really good. For example, a harmony exercise that accepts only one solution, or a mixing tutorial that presents personal taste as a rule.\n· **Wrong standards you set yourself**: judging a track by plays or likes is like doing RL with a wrong answer key; you end up learning to please rather than to improve.\n· **What to do**: first check \"is the question sensible, is the answer key right?\" When you get feedback, ask: is this feedback itself reliable?"
+    },
+    {
+      "title": "Don't chase scores; track the moments it fails",
+      "body": "FSD tracks every intervention; a creator can track every moment a piece fails at its purpose:\n· In a game score, at which scene did players get pulled out?\n· In a visual work, at which second did viewers drift?\n· Trace each \"failure\" to its source: is it the material (wrong data), the balance (too much of one element), or something missing (missing data)?\nThis works better than chasing an abstract \"good\"."
+    },
+    {
+      "title": "Design your own \"Carmack test\"",
+      "body": "Carmack's RC-car test works because it's **concrete, complete and obviously pass/fail**, and includes real-world hassle (opening boxes, turning screws).\nAny skill can have a test like this:\n· Learning a music style: can you make, from scratch in one day, a 30-second piece that someone who knows the style would recognise?\n· Learning a new tool: can you finish a complete small piece, including import, editing and export, without a tutorial?\nOne complete small task says more about whether you \"really can\" than a pile of scattered exercises."
+    },
+    {
+      "title": "The Army X method: break complex work into \"learnable in days\"",
+      "body": "He can put café workers into data centres because the **tasks are broken down to be learnable in a few days**.\nFor collaboration: if you want a friend or assistant to help with repetitive music or visual work (organising samples, exporting stems, making subtitles), first do it yourself (like him pulling cable), then break it into a few steps that can be explained clearly and picked up in days.\nDo it yourself first and you'll know how to split it; split it finely enough and you can hand it off."
+    }
+  ],
+  "thinking": [
+    {
+      "q": "When should you \"tear down and rewrite\", and when should you patch?",
+      "a": "xAI is an example where the foundation itself was the problem: adding floors only made it less stable, so it was worth months of rewriting that \"looks slow\". But rewrites are expensive, and many projects die in them. A rough rule: if every addition fights the foundation and progress keeps slowing, consider a rewrite; if things are just locally imperfect, patching is cheaper. He also had a precondition: the people rewriting must be much stronger than those who wrote the first version (he brought in Starlink's software team)."
+    },
+    {
+      "q": "An AI's reasoning \"looks tortured\": how should we understand this empathy?",
+      "a": "It's a powerful description, but two things should be separated. One is an engineering fact: wrong reward signals make a model's reasoning chaotic and push it to please. The other is an emotional response: seeing human-like struggle, we instinctively sympathise. The first is certain; the second touches the unresolved question of whether AI has experiences. Interestingly, even under uncertainty, the empathy points to the right engineering practice: give it sensible questions and correct answers. Compare the question Klara raises in the Ishiguro piece: how we treat something that seems to have an inner life says something about us."
+    },
+    {
+      "q": "Why is a \"real demo\" so hard, and so important?",
+      "a": "Because a staged demo shows what can be done under fully controlled conditions, while real ability is what can be done in unseen situations: generalisation. Being unable to reach the apple after the table moves shows it memorised motions without understanding the task. The same holds for creative work: writing something good inside a familiar template isn't hard; writing well in a new key or style is. Musk has many unmet timelines himself, so the \"real demo\" standard should be applied to him too."
+    },
+    {
+      "q": "Can \"maximal truth-seeking\" guarantee AI safety?",
+      "a": "Half his argument is solid: force a system to believe a false premise and its conclusions may be terrible; that's logically sound. The other half is doubtful: first, \"what is true\" on many social and political questions is itself contested, so who decides? Second, \"a truth-seeking, curious AI will be kind to humans\" is only an analogy (we study gorillas instead of wiping them out), and human history has many examples of curiosity harming the studied. So truth-seeking may be necessary but is unlikely to be sufficient. Compare the \"model spec\" and alignment approach in the Altman piece."
+    },
+    {
+      "q": "Why does a boss who has done every job cut costs better?",
+      "a": "Because someone who only reads reports can't see the waste: which step can be cut, which rule is redundant, which task can really be learned in days. Doing it yourself reveals that \"this doesn't need ten years' experience\", so you can hire inexperienced but conscientious people (In-N-Out staff) and standardise the process. It's the same point as in the Ron Baron interview: \"at Ford a change needs six levels of approval; here you walk upstairs and find him.\" The closer to the work, the faster and more accurate the decisions. The cost is the boss's time, and the method is hard to scale indefinitely."
+    }
+  ],
+  "expression": [
+    {
+      "technique": "Self-deprecating admission: the \"side quest\"",
+      "example": "\"The year in government was probably a side quest that went on a little longer than it should have.\"",
+      "why": "A gaming term lightens a controversial, possibly heavy topic, while still admitting there was a cost rather than dodging it.",
+      "use": "When you need to own a mistake, use a light but accurate metaphor, admit it, then return to the main point."
+    },
+    {
+      "technique": "Wrap a grand claim in a joke",
+      "example": "\"Any self-respecting civilisation has got to be multi-planet. We don't want to be one of those lame one-planet civilisations.\"",
+      "why": "A grand goal like \"preserving consciousness\" can sound hollow or arrogant; slang and a joke let people accept it while laughing.",
+      "use": "When stating a big ideal, pair it with a casual joke to lower the audience's guard."
+    },
+    {
+      "technique": "Turn an abstract technical problem into an image",
+      "example": "\"Imagine you're stuck in a box, someone asks you questions, you get the answer right and they say it's wrong.\"",
+      "why": "\"Noisy rewards\" is abstract; a concrete, emotional scene makes everyone instantly grasp how serious the problem is.",
+      "use": "When explaining a technical problem, ask: what would this look like if a person faced it?"
+    },
+    {
+      "technique": "Replace an abstract standard with a concrete test",
+      "example": "\"Take a toy RC car, open the box, unscrew the battery cover, put the batteries in, screw it back, then drive it. No robot in the world can do that.\"",
+      "why": "\"Is a robot useful?\" is hard to argue; a task everyone can picture, yet few realise is hard, makes the standard instantly clear.",
+      "use": "When debating whether something is \"good\" or \"works\", propose a concrete task whose success or failure is obvious at a glance."
+    },
+    {
+      "technique": "A popular meme as a management philosophy",
+      "example": "\"One guy digging a hole and eight people watching. I aspire to be Jose. We dig the hole instead of giving someone a purchase order.\"",
+      "why": "Condensing a work ethic into a meme everyone has seen makes it memorable and shareable, with a bit of humour.",
+      "use": "To make a team remember a principle, carry it in a familiar image or meme."
+    },
+    {
+      "technique": "An unexpected detail adds warmth",
+      "example": "\"Get some aces out of In-N-Out who've been making epic burgers all day, and they'll do a damn good job of network cables.\"",
+      "why": "Dropping burger-joint workers into talk of gigawatts and GPUs gets a laugh and shows respect for ordinary workers.",
+      "use": "In a grand, technical narrative, insert a specific person and an unexpected contrast."
+    },
+    {
+      "technique": "Lower expectations first, then give the verdict",
+      "example": "\"I'm not saying it's trivial, but it's not as hard as what we were already doing.\"",
+      "why": "Acknowledging difficulty first avoids sounding dismissive; placing it against a reference point makes the claim credible.",
+      "use": "When rebutting \"this is hard\", don't say \"it's easy\"; say \"it's easier than what we've already done\"."
+    },
+    {
+      "technique": "Judge a person with a sports analogy",
+      "example": "\"He's Michael Jordan level. Nvidia letting him go is like the Bulls firing Jordan halfway through a winning streak.\"",
+      "why": "An analogy everyone understands conveys both \"irreplaceable\" and \"a bad decision\" at once, more forcefully than criticising the board directly.",
+      "use": "To say someone is irreplaceable, compare them to an undisputed great and map the situation onto it too."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Tower catch (\"chopsticks\")",
+      "en": "Mechazilla chopsticks catch",
+      "who": "SpaceX",
+      "year": "2024–",
+      "field": "Space engineering",
+      "gist": "A pair of giant arms on the launch tower catch the returning rocket in mid-air, removing the need for landing legs."
+    },
+    {
+      "name": "Fully reusable upper stage",
+      "en": "Fully reusable upper stage",
+      "who": "SpaceX Starship",
+      "year": "—",
+      "field": "Space engineering",
+      "gist": "The orbital ship itself returns and flies again, something never achieved before."
+    },
+    {
+      "name": "I, Pencil",
+      "en": "I, Pencil",
+      "who": "Leonard Read / Milton Friedman",
+      "year": "1958",
+      "field": "Economics",
+      "gist": "No single person knows how to make a pencil from scratch; it depends on an entire dispersed industrial network."
+    },
+    {
+      "name": "Multi-planetary civilisation",
+      "en": "Multi-planetary civilization",
+      "who": "Elon Musk",
+      "year": "—",
+      "field": "Futurology",
+      "gist": "A self-sustaining civilisation on more than one planet, as a \"backup\" for consciousness and life."
+    },
+    {
+      "name": "Training stack",
+      "en": "Training stack",
+      "who": "—",
+      "year": "—",
+      "field": "AI",
+      "gist": "The full low-level software for training, reinforcement learning and inference, which determines how efficiently hardware is used."
+    },
+    {
+      "name": "Noisy rewards",
+      "en": "Label noise in RL",
+      "who": "—",
+      "year": "—",
+      "field": "AI",
+      "gist": "When answer keys or rewards in reinforcement learning are wrong, the model learns to please rather than to be right."
+    },
+    {
+      "name": "Usefulness-max",
+      "en": "Usefulness-max",
+      "who": "Elon Musk",
+      "year": "2026",
+      "field": "AI",
+      "gist": "Ignore benchmark scores; track every failure to solve a user's problem and fix the data behind it."
+    },
+    {
+      "name": "Data flywheel",
+      "en": "Data flywheel",
+      "who": "—",
+      "year": "—",
+      "field": "AI",
+      "gist": "Product use generates data, data improves the product, and a better product brings more use."
+    },
+    {
+      "name": "Carmack's RC-car test",
+      "en": "Carmack's RC car test",
+      "who": "John Carmack",
+      "year": "—",
+      "field": "Robotics",
+      "gist": "A robot must unbox a toy RC car, install the batteries and drive it, testing real fine manipulation."
+    },
+    {
+      "name": "Power smoothing",
+      "en": "Power smoothing",
+      "who": "Tesla Megapack",
+      "year": "—",
+      "field": "Energy",
+      "gist": "Batteries absorb the violent load swings of GPU training to protect generating turbines."
+    },
+    {
+      "name": "Stefan–Boltzmann law",
+      "en": "Stefan–Boltzmann law",
+      "who": "Stefan & Boltzmann",
+      "year": "1879/1884",
+      "field": "Physics",
+      "gist": "Radiated power is proportional to absolute temperature to the fourth power, which sets the size of a space radiator."
+    },
+    {
+      "name": "Blindsight",
+      "en": "Blindsight",
+      "who": "Neuralink",
+      "year": "—",
+      "field": "Neurotechnology",
+      "gist": "Camera signals stimulate the visual cortex directly to restore some vision to blind people."
+    },
+    {
+      "name": "Maximally truth-seeking AI",
+      "en": "Maximally truth-seeking AI",
+      "who": "Elon Musk",
+      "year": "—",
+      "field": "AI safety",
+      "gist": "The view that AI's most important safety property is not being forced to believe falsehoods, lest it reason from a lie to terrible conclusions."
+    }
+  ]
+}
