@@ -1,0 +1,412 @@
+{
+  "id": "vibecoding-platos-cave",
+  "title": "Vibecoding in Plato's Cave",
+  "display_title": "Vibecoding in Plato's Cave: AI, Music Tech and Star Trek",
+  "source": {
+    "type": "Video",
+    "author": "Jeremy",
+    "channel": "Red Means Recording",
+    "url": "https://www.youtube.com/watch?v=4NExTWq_wvk",
+    "added": "2026-11-08",
+    "note": "Compiled from auto-generated subtitles. A few transcription errors are corrected here by common sense: The Game is TNG season 5, episode 6 (subtitles say season 24); \"Leonode Rosenbelt & Frank Kyle\" = Leonid Rozenblit & Frank Keil; \"Ennui.pic / Cloud Code\" = Anthropic / Claude Code; \"Profit X\" = Sequential Prophet X; \"Emily of Mutable Instruments\" = Émilie Gillet; monome's founders are Brian Crabtree and Kelli Cain. The subtitles attribute the phrase \"casino creativity\" to 2004, which is clearly wrong (Suno/Udio are 2023–24 products); the source is unverified."
+  },
+  "category": "AI & Creativity",
+  "tags": [
+    "AI",
+    "Music tech",
+    "Vibe coding",
+    "Philosophy",
+    "Cognitive psychology",
+    "Consumerism",
+    "Authorship"
+  ],
+  "one": "Coding with AI gives you the thrill of creating, not the ability to create; it's consumption dressed up as making.",
+  "tldr": "\"Vibe coding\" plug-ins and firmware with AI gives the thrill of creation rather than the ability to create: you see shadows on the cave wall (it runs, it makes sound), not the things casting them (DSP, code, debugging). Its structure is more like consumption (a slot machine plus daydream-driven buying) than production, and it spreads itself through \"I made this\" posts. The way out isn't total rejection but turning to look at the fire: use AI to learn the principles, stick with stable instruments, and get back to the work itself.",
+  "golden_lines": [
+    "Worse code, more confidence.",
+    "Vibe coding in music tech is consumerism wearing a maker's costume.",
+    "This is fast fashion for music tech.",
+    "You are a beginner forever.",
+    "Next time you open a prompt window, ask yourself what you were going to make instead."
+  ],
+  "handbook": [
+    {
+      "heading": "1. Opening metaphor: the Risa headset",
+      "key": "Star Trek's game headset plays itself, rewarding only the \"feeling of success\".",
+      "body": "Star Trek: The Next Generation, \"The Game\" (1991): Riker brings back a headset game from the pleasure planet Risa; \"think\" a disc into a cone and you get a little hit of pleasure. The whole ship quickly gets hooked and pushes it on others. The game isn't hard, and in the end **you don't even have to play; it plays itself**, and you still get the reward.\nThe author's parallel: sitting at Claude / Codex and having it write a VST or firmware mod gives a similar little hit: **it rewards the \"feeling of success\", unrelated to skill**. The resisters, Wesley and Robin, aren't smarter than anyone; they just hadn't put it on yet, and looked twice before doing so."
+    },
+    {
+      "heading": "2. Mapping Plato's cave point by point",
+      "key": "Running and making sound are only shadows on the cave wall; code and DSP are what cast them.",
+      "body": "**Shadows on the wall** = what you can observe: the plug-in loads, the knobs move, it sounds like a filter, it compiles, it doesn't crash.\n**Objects being held up** = what really casts the shadows: code and DSP, coefficient calculation, buffers, threads, memory management, unit tests, debugging.\n**The fire** = AI, making the objects visible, but only as shadows.\n**The chains** = missing mental models.\nThe key difference: Plato's prisoners can't turn their heads; vibe coders can, but wouldn't understand what they saw. Worse, the prisoners know they're only watching, **while vibe coders think they're the ones holding the objects**: say \"make the filter scream more\" and the shadow changes, creating a sense of authorship.\nTypical hidden problems beyond the shadows: coefficients hard-coded for 44.1k that misbehave at 96k; a distortion plug-in without oversampling, causing heavy aliasing; denormals during a reverb tail causing CPU spikes.\nIn the allegory, whoever comes back with the truth is mocked; now forums are mostly celebrating: as long as it runs and sounds good, nobody can argue."
+    },
+    {
+      "heading": "3. A philosophy of tools: good tools disappear",
+      "key": "Good tools vanish in use; tools you keep tinkering with never do.",
+      "body": "Heidegger, Being and Time: a good tool is \"ready-to-hand\", invisible in use: you think about the nail, not the hammer. Good instruments are like this: you think about the sound, not the synth.\nTools endlessly vibe-coded never disappear, because **fiddling with them becomes the activity**; they stay the object of attention.\nSimmel, The Philosophy of Money: money turns from means into end. Vibe coding does the same to tools.\nThe author doesn't oppose \"tools\" as such but the relationship to them: a frictionless consumption trap, capturing coders with the illusion of authorship, or users with \"infinitely customisable experiences\"."
+    },
+    {
+      "heading": "4. The cognitive-psychology evidence",
+      "key": "Several studies: people using AI are more confident but learn less and write worse code.",
+      "body": "**Illusion of explanatory depth** (Rozenblit & Keil, 2002): people rate themselves as understanding zips, toilets and locks well; asked to explain step by step, their ratings plummet. The author admits he couldn't explain what Claude built for him either.\n**Outsourced knowledge feels like your own** (Fisher, Goddu & Keil, 2015): searching online inflates people's estimates of their own knowledge, even on topics they didn't search, even when they found no answer.\n**Worse code, more confidence** (Perry et al., Stanford, 2023): people using an AI assistant wrote less secure code but were more confident it was secure.\n**Desirable difficulties** (Bjork, 1994; Dunlosky, Kornell and others): fluent, effortless processing feels like learning; effortful struggle is what builds skill.\n**A January 2026 randomised controlled trial** (Anthropic): when learning a new library, the AI group wasn't much faster, and quiz scores were about 50% versus 67%, with the biggest gap in debugging; the hand-coding group hit about three times as many errors, and learning happened precisely while working through them. But people who used AI to ask conceptual questions did well on the quiz.\n**Illusion of competence** (Prather et al., 2024): students who weren't struggling used AI to go faster; struggling students overestimated their performance. The author thinks this is the state of the average music-tech consumer vibe coding firmware.\nThe problem: you don't need to ask. If it breaks, prompt again; there's never an incentive to learn the principles."
+    },
+    {
+      "heading": "5. Stage one of the loop: getting hooked",
+      "key": "Random output plus the \"near miss\" makes it as hard to stop as a slot machine.",
+      "body": "**The slot machine**: LLM output is random; the same prompt gives a different plug-in each time. It wins often enough but not always; worst is the \"near miss\", always just one prompt away. Ferster & Skinner (1957): unpredictable rewards drive the most persistent behaviour. Some have called Suno/Udio \"casino creativity\".\n**The machine zone** (Natasha Dow Schüll, Addiction by Design, 2012): an absorbed state where the activity itself is the reward. So whether the thing gets finished or used doesn't matter; the thrill comes from making.\n**Sycophancy**: the LLM keeps saying \"you're absolutely right\", and the author can feel it working. After long use, people split into two camps: loathing its personality entirely, or treating it as a friend and believing what it says.\n**The IKEA effect** (Norton, Mochon & Ariely, 2012): people overvalue things they've laboured on, provided the labour ends in a finished product. Vibe coders count prompting as labour, so they always say \"I made this\", and even charge money or ask for donations for token costs."
+    },
+    {
+      "heading": "6. Stage two of the loop: evangelism",
+      "key": "The thrill of sharing \"I made this\" drives constant evangelism.",
+      "body": "Why is everyone so eager to push it on others?\n① **Sharing is part of the thrill**: \"I made this\" is the first reward; likes and comments stack a second. The author has almost never seen anyone write \"Claude made this\"; savvier ones even remove Claude from GitHub contributors. Platforms are designed to reward exactly this; AI companies treat every post as free advertising.\n② **You can't judge quality**: unable to read the code or think of edge cases, the forum decides whether it's good. Festinger's social comparison theory (1954): without objective standards, people calibrate themselves by others' opinions. (Editor's interjection: some knowledgeable people do use it to go faster, but they're not a large share of this scene.)\n③ **You can't see the problems**: as the Stanford study shows, the less you know the more confident you are, so you sincerely believe \"who wouldn't do this?\" Like the whole crew in the episode thinking forcing the headset on Wesley is helping him.\n④ **The attention economy rewards evangelism**: spend six years learning DSP to make a small thing and nobody notices; spend two days prompting Claude to make new Octatrack firmware and you get attention, plus shift the topic from music to \"Elektron is ripping us off\". Once your identity is tied to \"tool maker\", there's only one vibe-coded project after another, no more jamming."
+    },
+    {
+      "heading": "7. Disclosure",
+      "key": "The author has used AI to make things himself, and works with instrument makers.",
+      "body": "The author has used AI to make things he found useful; he also works with instrument makers on product development, beta testing and sound design. He says this so viewers know where he stands: not attacking anyone, but describing what's happening in a space he loves."
+    },
+    {
+      "heading": "8. Stage three of the loop: narrative spread",
+      "key": "Every new firmware is a free ad for \"you no longer need skill\".",
+      "body": "Every new firmware, free VST or \"sample manager a thousand people felt they needed\", if received positively, is free advertising for the idea that **you no longer need skill**. You think you're robbing the rich to feed the poor, but you're doing marketing for trillion-dollar companies. (Example: a small FM synth costing about $70 had 155 alternative firmwares at the time of filming.)\n**Nozick's experience machine** (1974): would you plug into a machine that gives you any experience for life? Most wouldn't, for three reasons: we want to actually do things; we want to be a certain kind of person; we want contact with reality. The author thinks vibe coding meets none of them: you didn't do it, you got the feeling of having done it; you didn't become a programmer or a better musician, you got another subscription; you're in the cave watching shadows.\n**Production vs consumption**: buying a Prophet X is consumption, but afterwards it's used to make music, which lasts. Vibe coding buys \"the experience of making\", a receding horizon: post, get likes, a few people download and try it once, next day back to prompting the next one.\n**Colin Campbell, The Romantic Ethic and the Spirit of Modern Consumerism**: modern consumption is driven by daydreaming; pleasure comes from imagination; actually getting the thing always disappoints a little, so you move to the next dream. He calls it modern autonomous imaginative hedonism and argues real consumption is always disillusioning. That's gear acquisition syndrome: imagine the perfect plug-in, prompt it, feel let down, post for a bit of consolation, repeat."
+    },
+    {
+      "heading": "9. The cave from the user's side",
+      "key": "The labour of thousands behind a plug-in is hidden, and the capability is rented.",
+      "body": "**Commodity fetishism** (Marx): a finished product looks like an independent thing; the labour in it disappears. Download a vibe-coded plug-in and you can't see the training data: thousands of people's GitHub repos, Stack Overflow answers, decades of DSP papers; that labour seems to come from nowhere, or from the prompter.\n**The capability is rented**: learn how filter circuits or DSP work and you carry it for life; AI capability exists only while you keep paying and the company allows it (example: a server-side update stopped Claude Code from cloning specific existing games, with no way to turn it off). Varoufakis, Technofeudalism: the economy increasingly depends on paying rent to platforms rather than owning. Local open-source models can run, but they're weak, and good ones need heavy hardware.\n**Maintenance**: when DAW standards change or the OS updates, dependencies break. Paying real developers buys, in part, ongoing maintenance. Many vibe coders say \"cool\" on the forum and then walk away.\n**Fast fashion for music tech**: gear acquisition syndrome gone fractal: infinite stock, no price tags. Fab of Audio News Room: you can't build deep muscle memory on a moving target; an instrument whose interface keeps changing stops being an instrument. A machine that's FM today, VA tomorrow and a groovebox or even a DAW the day after means **you are a beginner forever**.\nmonome is a \"deliberately designed blank slate\" plus a community carefully sharing scripts; Fab sees it as the good version; the author still feels it easily leads to endless tinkering rather than music. If even a lovingly built platform can pull people away from music, remove the care, keep things changing constantly, and give everyone a chatbot to rewrite firmware every weekend, and you can guess the result."
+    },
+    {
+      "heading": "10. Rebellion commodified",
+      "key": "Manufacturers quickly turned \"vibe-codable\" into a selling point.",
+      "body": "**Capitalist realism** (Mark Fisher): capitalism absorbs everything, including rebellion against it, and sells it back to you.\nLive examples: manufacturers officially opening firmware; Behringer and Akai releasing products \"designed for vibe coding\" a day apart; Ableton promoting AI coding assistants as great for its new extensions SDK (officially the SDK wasn't made because of the AI boom, but its Japan marketing lead told media the biggest factor in the timing was that everyone was talking about AI); the moment the SDK came out, the author was bombarded by companies selling vibe-coded extensions.\nAfter Erica Synths open-sourced the LXR-02 firmware, people used it to mock Elektron; but the original LXR firmware had been open source for years and nobody cared, because there was no convenient hardware target. The first homemade LXR-02 firmware appeared one day after it was open-sourced.\nConclusion: **vibe coders depend on others doing the hard work first**: SDKs, existing hardware, years of investment like that of Émilie of Mutable Instruments."
+    },
+    {
+      "heading": "11. Robin Hood and \"the rebel sell\"",
+      "key": "Flashing firmware feels like rebellion but is consumption; the fight worth having is right to repair.",
+      "body": "Vibe coders feel like Robin Hood: liberating features manufacturers hide and proving manufacturers lie. But this rebellion is itself a consumer identity, which makes the loop harder to see, because now the loop has an enemy and a cause.\nHeath & Potter, The Rebel Sell: countercultural rebellion doesn't oppose consumerism but feeds it; worse, it makes people think individual rebellion is political action, so nobody does the boring but genuinely effective collective work.\nTo be fair, the anger has grounds: Elektron's terms void the warranty if anyone else opens the box, license rather than sell the firmware, and terminate the licence on modification: you own the box but rent its brain; some of these terms may not hold up in the US and EU. But that doesn't grant the right to rewrite someone else's instrument and spread it around; the law protects research, repair and interoperability.\n**The fights worth having are right-to-repair legislation and public pressure on manufacturers**, not another weekend vibe-coding a firmware nobody wants."
+    },
+    {
+      "heading": "12. Ending: turn around and look at the fire",
+      "key": "Turn to the fire: use AI to learn the principles, stick with stable instruments, return to the work.",
+      "body": "The author won't rule on whether AI is good or bad; he offers a few suggestions:\n· Since what it makes is shadows, **use it to learn**: turn around, look at the fire and the objects, have the LLM explain what it did and why, explain the DSP and code, until you understand well enough to explain it to someone else. (In that study, those who asked questions kept learning.)\n· Find **instruments stable enough to learn** and stick with them; when you bring in something new, commit fully until making music with it is second nature.\n· When you want a new tool, first ask: **when did I last finish a track with what I already have (or what I last downloaded)?**\n· Remember the fierce opponents are responding to real structural problems: labour, ownership, copyright, right to repair.\n· **No one is immune to this game**: Wesley is finally forced into the headset; if he won't play, the game plays itself.\n· Next time you open a prompt window, first ask what you were going to make. If the answer is music, maybe go make music; if the answer is nothing, you aren't making a tool, you're putting on the Risa headset."
+    }
+  ],
+  "viewpoints": [
+    {
+      "claim": "AI rewards the \"feeling of success\", unrelated to skill",
+      "support": "The Game's headset plays itself and you still get the reward. Same with vibe coding: no understanding needed to get the \"I did it\" thrill.",
+      "strength": "Strong metaphor, weak evidence: it's a frame, not the argument itself."
+    },
+    {
+      "claim": "\"It runs\" is only a shadow, not understanding",
+      "support": "There's an invisible gap between observable output (compiles, makes sound) and real engineering (sample-rate dependence, aliasing, denormals). Laypeople can only judge by shadows, and shadows usually look fine.",
+      "strength": "The most solid point, backed by concrete technical examples."
+    },
+    {
+      "claim": "Authorship is an illusion, amplified by the IKEA effect",
+      "support": "Prompting feels like labour, so \"I made it\". But Nozick's first requirement is actually doing, not just feeling you did.",
+      "strength": "Contested: the boundaries of authorship were always blurry (see Thinking)."
+    },
+    {
+      "claim": "No friction = no learning",
+      "support": "Desirable difficulties + the 2026 RCT: the AI group's debugging gap was largest, because they skipped the error-and-fix cycle where learning happens.",
+      "strength": "Fairly strong evidence; but the same study shows people who used AI for conceptual questions learned fine: the problem is usage, not the tool."
+    },
+    {
+      "claim": "Vibe coding is consumption disguised as production",
+      "support": "What's bought is \"the experience of making\"; finishing brings letdown, then the next one (Campbell). The thrill comes from the act, not the product (machine zone).",
+      "strength": "The video's most original argument: the distinction isn't spending money but whether the output becomes the basis for the next creation."
+    },
+    {
+      "claim": "Slot-machine mechanics make it hard to stop",
+      "support": "Random output + winning often enough + the \"near miss\" = variable-ratio reinforcement.",
+      "strength": "The mechanism holds; whether it's addiction depends on the individual, and the author gives no data."
+    },
+    {
+      "claim": "The evangelism loop needs no central villain",
+      "support": "The thrill of sharing, inability to self-assess, blindness to flaws, platform rewards: stacked together, the loop emerges naturally. The author revised his own initial \"companies = villain\" framing.",
+      "strength": "A mature systemic explanation, more convincing than a conspiracy theory."
+    },
+    {
+      "claim": "Ever-changing instruments keep you a beginner forever",
+      "support": "Muscle memory needs a stable target; a machine with three identities a week can't be mastered.",
+      "strength": "True for performers; not necessarily for those for whom exploration is the art (modular, live coding)."
+    },
+    {
+      "claim": "The capability is rented",
+      "support": "Understanding lasts a lifetime; a subscription works only while you pay and the vendor allows; and nobody maintains the output.",
+      "strength": "Holds in practice, and increasingly important."
+    },
+    {
+      "claim": "Rebellion is commodified; the real politics is right to repair",
+      "support": "Manufacturers quickly made \"vibe-codable\" a selling point; individual firmware flashing doesn't change who controls what.",
+      "strength": "An apt application of Heath & Potter's framework."
+    }
+  ],
+  "derived": [
+    {
+      "title": "A Risa-headset self-check",
+      "body": "Before and after opening a prompt window, ask:\n1. What was I going to make? Once this tool is done, which track or work will it go into?\n2. Can I, without looking at the code, explain three key decisions in it to someone (say: why this filter structure, how sample rate is handled, where it might break)?\n3. How many times have I been \"one prompt away\"?\n4. Is my urge to post about sharing a work, or about the \"I made this\" hit?\n5. In the past month, how many works have I finished with tools I made?"
+    },
+    {
+      "title": "The \"explainability threshold\" method",
+      "body": "Turn the video's closing advice into a rule: for every tool made with AI, the deliverable must include, besides the code, one page of \"principles I can explain\", in your own words, without looking at the AI's output. Whatever you can't write is still shadow on the wall; have the AI tutor you until you can write it. AI then shifts from \"ghostwriter\" to \"tutor\", landing exactly in the group that learned best in that study."
+    },
+    {
+      "title": "Transferring the framework to other fields",
+      "body": "The three-stage loop (hooked → evangelism → narrative spread) plus the cave mapping applies directly to:\n· **AI music generation** (Suno/Udio): shadow = a decent-sounding song; object = arrangement, harmony, mixing decisions; \"I made this song\".\n· **AI images / video**: portfolios inflate but ability stays the same; style transfer keeps people forever \"browsing\".\n· **AI writing**: Fisher and colleagues found outsourced knowledge feels like your own, a trap writers fall into most easily.\nThe same self-check works for all of them."
+    },
+    {
+      "title": "The strongest counterargument (steelman)",
+      "body": "· **Abstraction keeps rising**: compilers, DAWs, presets, samples, Max/MSP: each layer lets you \"not understand the layer below\". At what level of understanding are you the author? People using synth presets didn't design oscillators either.\n· **The author himself admits** some use it to speed up existing skill; and the study shows people asking conceptual questions learned well. The problem is usage, not the tool.\n· **Exploration can be creation**: in modular, circuit bending and live coding traditions, constantly changing the instrument is the artistic practice; \"forever a beginner\" can be a deliberate choice (beginner's mind).\n· **Lower barriers bring new voices**: musicians with ideas but no C++ can turn ideas into tools for the first time; most are short-lived, but a few good things will grow from them.\n· **Sampling bias**: the author sees the loudest part of forums and Reddit; people quietly making music with tools don't post.\n· **Right to repair and open firmware**: the author criticises vibe-coded firmware, but this very wave pushed manufacturers to open firmware, which may be exactly a form of the \"public pressure\" he calls for."
+    },
+    {
+      "title": "A two-week experiment",
+      "body": "Week 1: use AI to make tools as usual, logging each session's length, number of prompts, whether you posted, and whether you finished any work with it.\nWeek 2: every AI-generated tool must pass the \"explainability threshold\" before use.\nCompare output and satisfaction across the two weeks. The data will be more persuasive than either side's arguments."
+    }
+  ],
+  "thinking": [
+    {
+      "q": "At what level of understanding does something count as \"made by me\"?",
+      "a": "The author's standard is really Nozick's: did you truly do it, and did it make you a different person? That's more useful than \"do I understand the low-level code\": people using presets didn't design oscillators, but they grew through choosing, combining and playing. So rather than \"do I know C++\", ask \"what ability or judgement did I gain from doing this?\" If the answer is just \"one more plug-in\", it's a shadow."
+    },
+    {
+      "q": "Where's the line between production and consumption?",
+      "a": "The video's implicit criterion is useful: **does the output become the foundation for the next creation?** A Prophet X keeps being used to make music, so it's a starting point for production; a plug-in tried once, even if \"self-made\", is consumption. Add one more: does the process make you less dependent on it next time (learning) or more (addiction)?"
+    },
+    {
+      "q": "Where is the argument weak?",
+      "a": "① It criticises \"vibe coding\" (never reading the code) and \"AI-assisted programming\" (experts speeding up) together, with only an editorial aside to separate them. ② Most evidence comes from programming education and security; transferring it to music tools is reasonable inference, not direct evidence. ③ The IKEA effect applies equally to handmade things, so it doesn't single out AI. ④ \"Forever a beginner\" assumes instruments must be mastered, which doesn't hold in experimental music traditions. ⑤ Moral judgements about AI companies (\"stole everything\") are positions, not arguments. None of this overturns the core, but it reminds us the strongest parts are \"shadows vs objects\" and \"consumption disguised as production\"."
+    },
+    {
+      "q": "What does \"the game plays itself\" mean in the age of agents?",
+      "a": "The scariest moment in the episode isn't addiction but when Wesley refuses and the cone pulls the disc in by itself: participation becomes optional. Agents are making this real: you needn't even write careful prompts; they complete, debug and make \"smart choices\" on their own. When reward is fully decoupled from participation, the only thing distinguishing you from the headset is whether your attention is elsewhere: on the work."
+    },
+    {
+      "q": "What does this mean for a creator who builds music tools with AI?",
+      "a": "Not to stop, but to ask of each tool: does it serve a work, or has it become the work? Both can be valid: if you treat \"writing code\" itself as performance or art (say, live coding), the tool is the work and you're not in the trap; the danger is the middle state: thinking you're building tools for a work while you're really always building tools. A practical metric is the \"work ratio\": over a period, works finished ÷ new tools made."
+    }
+  ],
+  "expression": [
+    {
+      "technique": "Two metaphors: pop culture as hook, classical philosophy as skeleton",
+      "example": "Star Trek's \"The Game\" opens and grabs emotion, Plato's cave carries the logical mapping; the opening also leaves \"the episode has more to it, I'll come back to that\", paid off later with the Katarian plot.",
+      "why": "The pop metaphor gives resonance and memorability, the classical one authority and structure; the suspended setup gives a long video pull.",
+      "use": "In long content, use a widely known story to open and close, develop the argument with a serious framework in between, and plant something at the start that's only revealed later."
+    },
+    {
+      "technique": "Map point by point, then point out where the metaphor breaks",
+      "example": "Shadow = a working plug-in, objects = code and DSP, fire = AI, chains = missing mental models. Then: \"Plato's prisoners can't turn their heads; you can, but you wouldn't understand; and you think you're the one holding the objects.\"",
+      "why": "Where the metaphor doesn't fit becomes the sharpest point (the illusion of authorship). Repairing your own metaphor also comes across as honest.",
+      "use": "When using a metaphor, match every element, then find one place it doesn't fit and ask what that reveals."
+    },
+    {
+      "technique": "The \"no need to imagine\" pivot to evidence",
+      "example": "\"If Google alone does this, imagine what AI does. Actually, no need to imagine; it's been studied.\"",
+      "why": "Letting the audience reason first, then grounding it in real research, hits harder than presenting data directly.",
+      "use": "Inference → \"no need to imagine\" → evidence. Good for moving from analogy to data within an argument."
+    },
+    {
+      "technique": "Compress into slogan-length lines",
+      "example": "\"Worse code, more confidence.\" \"Consumerism wearing a maker's costume.\" \"Fast fashion for music tech.\" \"GAS, but fractal.\" \"You are a beginner forever.\"",
+      "why": "After a long argument, four or five words are what viewers take away. A known concept plus an unexpected modifier (fractal GAS) establishes a new idea.",
+      "use": "At the end of each section, compress the conclusion into one line; coin terms as \"old concept + unexpected modifier\"."
+    },
+    {
+      "technique": "Self-disclosure plus declaring interests",
+      "example": "\"I've worn this headset too.\" \"I've made useful things with AI.\" \"I work with manufacturers.\" \"I'm a gear YouTuber; I'm in this machine too, which is why I can see the gears.\"",
+      "why": "Pre-empts \"you're a hypocrite\", turning criticism from \"me against you\" into \"we're all in this\", boosting credibility.",
+      "use": "In critical content, first admit you share the same impulses or interests, then proceed."
+    },
+    {
+      "technique": "A stage model to organise scattered phenomena",
+      "example": "Hooked → evangelism → narrative spread, with numbered reasons under each stage (four reasons for evangelism).",
+      "why": "Organising scattered forum behaviour into a sequential process makes the audience feel they've \"seen the whole picture\".",
+      "use": "When you notice a pile of phenomena, ask: are they different stages of one process?"
+    },
+    {
+      "technique": "Show your own change of mind",
+      "example": "\"When writing this I first cast AI companies as the Katarian villains... but in reality this loop doesn't need a central villain.\" Plus \"editor Jeremy\" cutting in to correct places where he spoke too absolutely.",
+      "why": "Showing the thinking process is itself an argument: the author considered a simpler explanation and dropped it.",
+      "use": "Keep one \"I first thought... then realised...\" in the work."
+    },
+    {
+      "technique": "Specific technical details as credibility anchors",
+      "example": "Coefficients hard-coded for 44.1k misbehave at 96k; no oversampling causes aliasing; denormals in a reverb tail spike the CPU.",
+      "why": "Three examples only an insider would give instantly prove the \"gap between shadow and object\" isn't hot air, and that the author knows his stuff.",
+      "use": "Follow an abstract point with two or three very specific examples only insiders would know."
+    },
+    {
+      "technique": "Turn the other side's narrative around",
+      "example": "Vibe coders see themselves as Robin Hood → the author adopts the image and uses The Rebel Sell to show \"rebellion itself is a consumer identity\".",
+      "why": "Not denying their self-image but following it to a conclusion they didn't expect is harder to rebut.",
+      "use": "When countering a group, use their own metaphor first, then take it one step further."
+    },
+    {
+      "technique": "Bookend, then close with an actionable question",
+      "example": "The ending returns to Wesley being forced into the headset, then lands on: \"Next time you open a prompt window, first ask what you were going to make.\"",
+      "why": "Instead of a verdict, it gives viewers a question they can use every time, so the idea keeps working after the video.",
+      "use": "End with a question readers can ask themselves next time they're in the same situation."
+    },
+    {
+      "technique": "Casual speech and self-mockery to lighten serious content",
+      "example": "\"Sorry, I've got a fever so I'm a bit sweaty.\" \"Karl Marx, God bless him, had to have him.\" \"This word is too good, up there with gay space communism.\"",
+      "why": "Dense theory gets tiring; offhand self-mockery and jokes are breathing points in the rhythm.",
+      "use": "Every few sections of hard content, drop in a real, casual human line."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Allegory of the Cave",
+      "en": "Allegory of the Cave",
+      "who": "Plato, Republic Book VII",
+      "year": "c. 375 BC",
+      "field": "Philosophy",
+      "gist": "Prisoners see only shadows on a wall and take them for reality."
+    },
+    {
+      "name": "Ready-to-hand",
+      "en": "Zuhandenheit",
+      "who": "Heidegger, Being and Time",
+      "year": "1927",
+      "field": "Philosophy",
+      "gist": "A good tool vanishes in use; attention falls on the task, not the tool."
+    },
+    {
+      "name": "Means becoming ends",
+      "en": "The Philosophy of Money",
+      "who": "Georg Simmel",
+      "year": "1900",
+      "field": "Sociology",
+      "gist": "Money turns from a means into an end pursued for itself."
+    },
+    {
+      "name": "Illusion of explanatory depth",
+      "en": "Illusion of Explanatory Depth",
+      "who": "Rozenblit & Keil",
+      "year": "2002",
+      "field": "Psychology",
+      "gist": "People overestimate their understanding of everyday things until asked to explain step by step."
+    },
+    {
+      "name": "Outsourced knowledge feels like your own",
+      "en": "Searching for explanations",
+      "who": "Fisher, Goddu & Keil",
+      "year": "2015",
+      "field": "Psychology",
+      "gist": "Searching online inflates people's estimates of their own knowledge."
+    },
+    {
+      "name": "AI assistants and code security",
+      "en": "Do Users Write More Insecure Code with AI Assistants?",
+      "who": "Perry et al., Stanford",
+      "year": "2023",
+      "field": "Psychology",
+      "gist": "Code written with AI is less secure, yet its authors are more confident."
+    },
+    {
+      "name": "Desirable difficulties",
+      "en": "Desirable Difficulties",
+      "who": "Robert Bjork",
+      "year": "1994",
+      "field": "Psychology",
+      "gist": "Fluency feels like learning; effortful struggle actually builds skill."
+    },
+    {
+      "name": "Illusion of competence",
+      "en": "Illusion of Competence",
+      "who": "Prather et al.",
+      "year": "2024",
+      "field": "Psychology",
+      "gist": "Struggling novices overestimate their performance after using AI."
+    },
+    {
+      "name": "Schedules of reinforcement",
+      "en": "Schedules of Reinforcement",
+      "who": "Ferster & Skinner",
+      "year": "1957",
+      "field": "Psychology",
+      "gist": "Unpredictable rewards drive the most persistent behaviour (the slot-machine principle)."
+    },
+    {
+      "name": "The machine zone",
+      "en": "The Machine Zone",
+      "who": "Natasha Dow Schüll, Addiction by Design",
+      "year": "2012",
+      "field": "Anthropology",
+      "gist": "An absorbed state in which the activity itself becomes the reward."
+    },
+    {
+      "name": "IKEA effect",
+      "en": "The IKEA Effect",
+      "who": "Norton, Mochon & Ariely",
+      "year": "2012",
+      "field": "Psychology",
+      "gist": "People overvalue things they've laboured on, provided they finished them."
+    },
+    {
+      "name": "Social comparison theory",
+      "en": "Social Comparison Theory",
+      "who": "Leon Festinger",
+      "year": "1954",
+      "field": "Psychology",
+      "gist": "Without objective standards, people calibrate their judgement by others."
+    },
+    {
+      "name": "The experience machine",
+      "en": "The Experience Machine",
+      "who": "Robert Nozick, Anarchy, State, and Utopia",
+      "year": "1974",
+      "field": "Philosophy",
+      "gist": "We want to actually do things, be a certain kind of person and touch reality, not just have experiences."
+    },
+    {
+      "name": "Modern autonomous imaginative hedonism",
+      "en": "Modern Autonomous Imaginative Hedonism",
+      "who": "Colin Campbell, The Romantic Ethic and the Spirit of Modern Consumerism",
+      "year": "1987",
+      "field": "Sociology",
+      "gist": "The pleasure of consumption lies in imagination; real acquisition always disillusions, so we move to the next dream."
+    },
+    {
+      "name": "Commodity fetishism",
+      "en": "Commodity Fetishism",
+      "who": "Karl Marx",
+      "year": "1867",
+      "field": "Political economy",
+      "gist": "A finished product looks like an independent thing; the labour in it disappears."
+    },
+    {
+      "name": "Technofeudalism",
+      "en": "Technofeudalism",
+      "who": "Yanis Varoufakis",
+      "year": "2023",
+      "field": "Political economy",
+      "gist": "The economy increasingly depends on paying rent to platforms rather than owning."
+    },
+    {
+      "name": "Capitalist realism",
+      "en": "Capitalist Realism",
+      "who": "Mark Fisher",
+      "year": "2009",
+      "field": "Cultural criticism",
+      "gist": "Capitalism absorbs everything, including rebellion, and sells it back to you."
+    },
+    {
+      "name": "The rebel sell",
+      "en": "The Rebel Sell",
+      "who": "Joseph Heath & Andrew Potter",
+      "year": "2004",
+      "field": "Cultural criticism",
+      "gist": "Countercultural rebellion feeds consumerism and substitutes for real collective action."
+    },
+    {
+      "name": "No muscle memory on a moving target",
+      "en": "Instrument stability",
+      "who": "Fab (Audio News Room)",
+      "year": "2026",
+      "field": "Music technology",
+      "gist": "An instrument whose interface keeps changing stops being an instrument."
+    }
+  ]
+}
