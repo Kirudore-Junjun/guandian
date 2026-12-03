@@ -189,7 +189,7 @@ const L10N={
  en:{navH:'Notes',navC:'Concepts',navX:'Craft',kicker:'Field Notes · Weekly',h1:'Idea<span>book</span>',stats:(a,b,c)=>`${a} pieces · ${b} concepts · ${c} techniques`,search:'Search ideas, concepts, people…',all:'All',read:'Read',none:'Nothing matches',homeNote:'A new piece appears here each week. The Concepts and Craft libraries gather everything automatically.',
   back:'‹ Back',notFound:'Piece not found',more:'Full summary ›',less:'Hide summary ‹',tabs:{handbook:'Notes',viewpoints:'Claims',thinking:'Thinking',derived:'Spin-offs',expression:'Craft',concepts:'Concepts'},src:'Source & notes ›',orig:t=>`Original ${t} ↗`,vp:'Claim',q:'Question',tapC:'Tap a concept to read about it',
   use:'How I can use it',eg:'How the source does it',why:'Why it works',from:'From',want:'Want to practise',
-  cK:'Concepts',cH:'Concept<span>s</span>',cStats:n=>`${n} concepts grouped by field · tap one to read`,
+  cK:'Concepts',cH:'Concept<span> library</span>',cStats:n=>`${n} concepts grouped by field · tap one to read`,
   xK:'Craft of Expression',xH:'Craft<span> library</span>',xStats:'Techniques of expression learned from each piece. Tap ☆ to mark ones to practise.',starred:'★ To practise',noStar:'Nothing marked yet',loading:'Loading…',fail:'Could not load data. Please refresh.',soon:'English version coming soon — showing the Chinese original.'}
 };
 S.lang=(()=>{try{return JSON.parse(localStorage.getItem('gd_lang'))||'zh'}catch(e){return 'zh'}})();
@@ -306,7 +306,7 @@ function pane(e,tab){
   const it=(head,body)=>`<details class="it"><summary>${head}</summary><div class="body">${body}</div></details>`;
   if(tab==='handbook')return L.map(h=>it(`<span class="lab2">${esc(h.heading)}</span><div class="k">${esc(h.key||h.heading)}</div>`,paras(h.body))).join('');
   if(tab==='viewpoints')return L.map((v,i)=>it(`<span class="lab2">${t('vp')} ${String(i+1).padStart(2,'0')}</span><div class="t">${esc(v.claim)}</div>`,`<p>${md(v.support)}</p>${v.strength?`<div class="str">${esc(v.strength)}</div>`:''}`)).join('');
-  if(tab==='thinking')return L.map((t,i)=>it(`<span class="lab2">${t('q')} ${i+1}</span><div class="t">${esc(t.q)}</div>`,paras(t.a))).join('');
+  if(tab==='thinking')return L.map((x,i)=>it(`<span class="lab2">${t('q')} ${i+1}</span><div class="t">${esc(x.q)}</div>`,paras(x.a))).join('');
   if(tab==='derived')return L.map(d=>it(`<div class="t">${esc(d.title)}</div>`,paras(d.body))).join('');
   if(tab==='expression')return L.map((x,i)=>exCard({...x,_k:e.id+':'+i},false)).join('');
   if(tab==='concepts')return `<div class="cg">${L.map(c=>cpt(c,false)).join('')}</div><div class="note">${t('tapC')}</div>`;
