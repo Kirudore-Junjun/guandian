@@ -1,0 +1,240 @@
+{
+  "id": "anatomy-of-a-screenplay",
+  "title": "Anatomy of a Screenplay — Movie Script Format Explained (And Why It Matters)",
+  "display_title": "Anatomy of a Screenplay: Why the Format Is So Strict, and How the Masters Break It",
+  "source": {
+    "type": "Video",
+    "author": "StudioBinder",
+    "channel": "StudioBinder",
+    "url": "https://www.youtube.com/watch?v=6PLSJBTzaGw",
+    "added": "2026-11-13",
+    "note": "Compiled from auto-generated subtitles. StudioBinder makes screenwriting and production software; the video demonstrates formatting in its own product and includes some promotion. Subtitle fixes: \"David K\" is David Koepp (writer of Carlito's Way); the co-writer of Halloween is Debra Hill (subtitles: Deborah); the 1948 antitrust ruling is the Paramount case. The many film clips used as editing gags are not included."
+  },
+  "category": "Film & Animation",
+  "tags": [
+    "Screenwriting",
+    "Script format",
+    "Filmmaking",
+    "Standardisation",
+    "Rules and breaking them",
+    "Workflow"
+  ],
+  "one": "A screenplay isn't a finished product but the crew's construction blueprint; you can still write in your own voice inside the format.",
+  "tldr": "A screenplay isn't a finished product but **the whole crew's blueprint**. Its format is so rigid (12-point Courier, fixed margins, scene headings, action, character, dialogue, parentheticals, transitions) because it was shaped bit by bit over a century of production: from the few-sentence \"scenario\", to the shot-by-shot \"continuity script\" of the studio era designed to control costs, to the \"master scene script\" born after 1948 to be readable and sellable, still used today. The format does three things: proves to readers you know the craft; makes **one page roughly one minute**, so length and budget can be estimated; and lets every department (director, AD, art department) extract what it needs from the same document. But rules don't mean mediocrity: Charlie Kaufman, Aaron Sorkin, Spike Lee, Todd Field, Greta Gerwig and John Carpenter all wrote in their own voices within the format.",
+  "golden_lines": [
+    "A screenplay is a blueprint, not a finished product.",
+    "One page equals roughly one minute.",
+    "Correct formatting signals you know what you're doing.",
+    "Following conventions doesn't have to feel restrictive.",
+    "It all starts with page one."
+  ],
+  "handbook": [
+    {
+      "heading": "1. History: the format was shaped by production",
+      "key": "Every change in script format happened because its use in the production process changed.",
+      "body": "· **Scenario**: the earliest films lasted minutes, and the written outline was a few sentences.\n· **Seeds of the master-scene format**: as films grew more complex, A Trip to the Moon (1902) already had multiple cuts and scenes; by The Great Train Robbery (1903), filmmakers were writing a series of descriptions scene by scene.\n· **Continuity script**: with the rise of the studio system in the 1920s, executives applied assembly-line methods to film and needed scripts detailing every shot and cut to **track costs and shooting time**.\n· **Master scene script**: a 1948 US antitrust ruling broke up the studio system, replaced by the \"package\" system: producers bundled script, actors and key creatives to raise money. Scripts shifted towards **readability and sellability**: keeping some continuity-script elements but focusing on story, with fewer technical details, **giving more control to the director**. That's the format still used today.\n**The point**: every change in script format came because its **use** in the production system changed."
+    },
+    {
+      "heading": "2. Basic specs and the title page",
+      "key": "12-point Courier, fixed margins, and a set way to write the title page.",
+      "body": "· **Font**: 12-point **Courier**. This became standard in the 1980s because it worked on typewriters and computers; it's **monospaced**, every character and space the same width, so length is stable and predictable.\n· **Margins**: 1.5 inches left; 1 inch right, top and bottom.\n· **Page numbers**: top right of every page except the first.\n· **Title page**: title centred and in capitals, sometimes underlined; below it \"Written by\" and the writer's name; if adapted, \"Based on\" and the source; contact or agent details bottom left; optional draft date bottom right."
+    },
+    {
+      "heading": "3. The six basic elements",
+      "key": "Scene heading, action, character, dialogue, parenthetical and transition each have their rules.",
+      "body": "**① Scene heading (slug line)**: a scene's most essential information: **location and time**. **EXT.** for exterior, **INT.** for interior, **INT./EXT.** for both; then a concise location name, with a dash and a more specific spot if needed; finally a dash and the time: a time of day, or relative to the previous scene, such as CONTINUOUS or MOMENTS LATER. Keep it to one line. Capitalised **subheadings** without INT/EXT can shift location or time within a scene.\n**② Action**: everything in the scene except dialogue. Present tense, usually describing only **what can be seen**; avoid characters' inner thoughts or flowery prose, because the camera can't film them. Some things are capitalised: a character's name on **first appearance**; sound effects, key details and props where necessary, but not excessively. **Unless you're also directing, don't write camera shots.**\n**③ Character cue**: when a character speaks, their name in capitals, indented 3.7 inches.\n**④ Dialogue**: 2.5 inches from the left. Extensions can go beside the name: **V.O.** (voiceover), **O.S.** (off screen), **PRE-LAP** (a line heard before the new scene begins). When a character keeps talking, or dialogue breaks across a page, add **CONT'D**.\n**⑤ Parenthetical**: under the character name, within dialogue, suggesting **how a line is performed**, or pauses and turns in a long speech. **Use sparingly**, only when absolutely necessary.\n**⑥ Transition**: a leftover from the continuity-script era, on the right of the page, ending with a colon: CUT TO:, DISSOLVE TO:, MATCH CUT TO:. These decisions are best left to the editor; **use only when vital to the story**.\n**Other**: for a montage write BEGIN MONTAGE at left above the scene heading and END MONTAGE at the end; on-screen text can use CHYRON or TITLE in capitals with a colon followed by the text (not for opening credits). No need to memorise; screenwriting software formats automatically."
+    },
+    {
+      "heading": "4. Why standardise",
+      "key": "The format proves you know the craft, makes a page about a minute, and helps every department break it down.",
+      "body": "**① Proving you know the craft**: for new writers, correct formatting mainly **signals to readers that you know what you're doing**. The master scene script's history is rooted in \"sellability\"; producers, agents and companies read huge numbers of scripts, and bad formatting gives them **a quick reason to toss it**.\n**② One page ≈ one minute**: the format is designed so each page averages about a minute of screen time; 120 pages is roughly a two-hour film, estimable before shooting.\n**③ Serving each department**:\n· **Director**: the master scene script gives just enough to understand the story without saying how to shoot or cut it, giving directors freedom they often lacked in the studio era.\n· **Shooting script**: once finalised for pre-production, the script is **locked** as the crew's authoritative version and given scene numbers. Later revisions are marked by WGA (Writers Guild) standard in **different colours**: white original, then blue, pink, yellow and so on, with revision date and colour at the top right of each changed page and on the title page; only changed pages are reprinted, so you can end up with a multicoloured \"**rainbow script**\". Added scenes get letter numbers (a scene inserted before 44 is A44); deleted scenes keep their numbers marked OMITTED, so existing numbering isn't disturbed.\n· **Assistant director (AD)**: does the **script breakdown**, dividing each page into **eighths** to estimate screen time, shooting time and hence budget, and colour-marking the elements each scene needs: cast, wardrobe, extras, stunts, sound and so on.\n· **Production designer**: important props and set dressing in capitals make their breakdown easier; concise writing means \"whatever is on the page must be there\", while leaving room for their own design.\n**Conclusion**: the script and its elements are designed as the crew's **ultimate blueprint**, **not a finished product in itself**."
+    },
+    {
+      "heading": "5. How the masters write in their own voices within the format",
+      "key": "Kaufman, Sorkin, Spike Lee and others deliberately break the format, for reasons that come from the work itself.",
+      "body": "· **Charlie Kaufman, Eternal Sunshine of the Spotless Mind**: a montage written as **one paragraph** without scene breaks. Normally each scene should be clearly separated for readability and the AD's breakdown; but here the lack of separation better conveys the feeling he wants: **fading memories blurring into each other** as Joel flashes through moments with Clementine.\n· **Aaron Sorkin**: scripts packed with dialogue, often pages without a line of action. From someone else, readers might not know what's happening on screen; for Sorkin, leaving out action lets him build the dialogue's distinctive **rhythm**.\n· **Spike Lee, Do the Right Thing**: uses action not only to describe images but to establish **his voice and viewpoint**. Introducing the men on the corner, he writes that they gather there every day all year round, without steady jobs but with \"the gift of gab\". This breaks the \"only what's visible\" rule, but the zoomed-out commentary foreshadows what's special about the film: not just a story but a broad commentary on race relations.\n· **Todd Field, Tár**: long, dense action including fine musical detail, fitting a film about a conductor. The script is only 94 pages, but he added a note at the start **warning potential financiers the film would run much longer** and couldn't be estimated by page count.\n· **Greta Gerwig, Lady Bird**: addresses the reader directly. In an early scene of the mother driving through Sacramento, she uses bold to tell readers to **remember this moment**, giving a short, skippable scene attention and making the ending's echo sweeter: the daughter asks her mother \"Did you get emotional the first time you drove in Sacramento?\" They're more alike than either will admit.\n· **John Carpenter and Debra Hill, Halloween**: **underlining** important actions to mark what will scare the audience in each scene.\n**Conclusion**: strict screenwriting conventions exist because they were shaped by the making of countless films; following them needn't be restrictive: **a script can be perfectly formatted and still wildly experimental and original**."
+    }
+  ],
+  "viewpoints": [
+    {
+      "claim": "The format was shaped by its uses",
+      "support": "From few-sentence scenarios, to shot-by-shot continuity scripts for cost control, to simplified master scene scripts for readability and sale, each change matched a change in production.",
+      "strength": "The most valuable angle: to understand a rule, first understand whom it serves."
+    },
+    {
+      "claim": "A script is a blueprint, not a finished product",
+      "support": "It is broken down and used by director, AD, art department, actors and others; concise writing deliberately leaves room for other creators.",
+      "strength": "A principle for any collaborative creation."
+    },
+    {
+      "claim": "Format is first of all a signal",
+      "support": "Readers wade through huge numbers of scripts; bad formatting gives them a reason to toss it quickly; correct formatting shows you know the craft.",
+      "strength": "Realistic and practical; it also shows \"professionalism\" largely comes from respecting conventions."
+    },
+    {
+      "claim": "Write only what the camera can see",
+      "support": "Action in present tense, no inner life or flowery prose; unless you're directing, no camera shots.",
+      "strength": "A basic rule; but the second half shows masters deliberately breaking it."
+    },
+    {
+      "claim": "One page is about one minute",
+      "support": "Monospaced fonts and fixed margins make length predictable for estimating running time, shooting time and budget.",
+      "strength": "The most direct benefit of standardisation: text can be converted into time and money."
+    },
+    {
+      "claim": "Leave decisions to the people who should make them",
+      "support": "Transitions to the editor, shots to the director, parentheticals sparingly, so as not to overstep.",
+      "strength": "A collaborative etiquette: the script's restraint is respect for other roles."
+    },
+    {
+      "claim": "Strong personal style is possible within the format",
+      "support": "Kaufman's merged montage, Sorkin's pure dialogue, Spike Lee's commentary, Field's musical detail, Gerwig's bold reminder, Carpenter's underlining.",
+      "strength": "Convincing cases; but they were all established writers, and breaking rules is riskier for newcomers."
+    },
+    {
+      "claim": "The reason for breaking a rule must come from the work itself",
+      "support": "Kaufman drops scene breaks to show memory blurring, Sorkin drops action for dialogue rhythm; each \"violation\" serves the feeling the work wants to convey.",
+      "strength": "The most transferable creative principle: break rules for a reason, and the reason should be in the work."
+    }
+  ],
+  "derived": [
+    {
+      "title": "For scoring films and games: the script as blueprint",
+      "body": "For anyone scoring film and games, the script format has a lot you can use directly:\n· **One page ≈ one minute**: from the script you can roughly estimate each scene's length and plan music length and structure early.\n· **INT./EXT. and DAY/NIGHT**: the scene heading itself is the first layer of sound-design information: indoors or out, day or night gives you a starting point for ambience and reverb space.\n· **CONTINUOUS and MOMENTS LATER**: the former suggests music may need to carry across scenes; the latter suggests a pause or transition.\n· **PRE-LAP**: sound entering before the picture changes is a very common scoring technique (music or dialogue leads, drawing the audience into the new scene).\n· **Capitalised sounds and props**: sounds the writer deliberately capitalised often mark sound-design moments that need attention.\n· **Montage**: between BEGIN and END MONTAGE is usually a stretch that needs a full piece of music to carry it.\n· **Gerwig's bold reminder**: where the writer asks readers to \"remember this moment\" is often where a musical motif should be planted and paid off at the end."
+    },
+    {
+      "title": "Standards and breaking them: parallels with jazz",
+      "body": "The video's conclusion is much like learning jazz:\n· **Master the standards first**: Real Book tunes, chord progressions and standard notation are, like 12-point Courier and scene headings, a shared language that lets collaborators read you quickly.\n· **Standards exist for collaboration**: a properly written lead sheet lets musicians play on the spot, just as a proper script lets departments break it down directly.\n· **Breaking rules needs a reason**: Kaufman drops scene breaks to show memory blurring; \"wrong notes\" in jazz also need direction and resolution.\n· **Masters break rules from mastery**: Sorkin and Kaufman first proved they knew the rules, earning the right (and ability) to break them.\nThis also connects with the Dune piece: a work must first make people want to enter (characters, form) before it can hide what it really wants to say."
+    },
+    {
+      "title": "Principles to borrow for other collaborative documents",
+      "body": "Several script-format principles apply directly to scores, project documents and notes for collaborators:\n· **Write only what others need and can act on**, not the feelings in your head (as action lines don't describe inner life).\n· **Leave decisions to whoever should make them**: leave room for the mix engineer and the players; don't fix every detail.\n· **Use a consistent format so people can scan quickly**: capitals, indents and colour coding all help others find their part in seconds.\n· **Version control**: the rainbow-script approach (reprint only changed pages, mark versions by colour, insert as A44, mark deletions OMITTED without renumbering) can be borrowed to manage revisions of a track or project.\n· **Speak directly to the reader when needed**: like Gerwig, put one bold line in the document telling collaborators \"this moment matters\"."
+    },
+    {
+      "title": "Links to other pieces in this collection",
+      "body": "· **How China Built All This**: the evolution of script format is a small example of \"use shapes rules\"; that piece shows performance scorecards shaping officials' behaviour, this one shows production shaping a document format. Both say: to understand a set of rules, look at whom it serves and what it rewards.\n· **Ron Baron interviews Musk**: Musk says \"iteration speed determines the pace of progress\"; the rainbow script and scene-numbering system exist precisely so one document can iterate quickly without disrupting the whole crew.\n· **Liminal Ambient**: that piece criticises a genre frozen by a formula; this one shows the formula (format) isn't the problem; the question is whether you can write in your own voice within it."
+    }
+  ],
+  "thinking": [
+    {
+      "q": "Why can a \"format\" matter so much?",
+      "a": "Because a format is a compressed collaboration protocol. A script is read by dozens of people in different roles, each caring about only part of it: the director about story, the AD about timing and scene elements, the art department about props and spaces, actors about lines. A uniform format lets everyone find what they need in seconds and trust they're reading the same version. The more uniform the format, the less friction in collaboration. It also explains why bad formatting gets a script tossed: it shows the writer doesn't yet understand the collaborative system."
+    },
+    {
+      "q": "When should you break the rules?",
+      "a": "Every example in the video shares one thing: the rule is broken so readers feel a particular quality of the work more precisely. Kaufman's merged montage lets readers experience memory's confusion as they read; Sorkin's pure dialogue lets readers hear the rhythm; Field's note honestly tells financiers the real running time. So a usable test: if breaking the rule makes the work's core experience clearer, it's worth it; if it's only to look different, it usually just raises others' cost of understanding."
+    },
+    {
+      "q": "What does the \"only write what's visible\" rule teach other kinds of creation?",
+      "a": "It forces the writer to translate inner feelings into actionable external detail. A script can't say \"she is sad\"; only what she does, says, holds. The same applies to lyrics, cues for performers and storyboards: abstract adjectives are hard to act on; concrete actions, sounds and objects are what others can pick up and amplify. Spike Lee's and Gerwig's exceptions also show that when you really need to convey a viewpoint, you can say it outright, but do so deliberately."
+    },
+    {
+      "q": "A script is \"not a finished product\": what does that mean for the writer?",
+      "a": "It means accepting the work will be changed by others: the director changes the pace, actors the tone, the editor the structure, the score the emotion. Over-writing the script limits other creators; writing just enough lets every role add something. There's a lesson for composers too: in film and games, music likewise isn't a standalone product but part of the whole experience. Knowing when to step back and leave space for picture and dialogue is a skill as well."
+    }
+  ],
+  "expression": [
+    {
+      "technique": "Explain rules through history",
+      "example": "Instead of listing format rules outright, it first tells the evolution from scenario → continuity script → master scene script, so viewers know why each rule exists.",
+      "why": "Knowing where a rule came from lets people truly understand and remember it, not just memorise it.",
+      "use": "When explaining a set of rules or standards, first tell what problem they arose to solve."
+    },
+    {
+      "technique": "Use film clips as editing gags",
+      "example": "At \"who wrote this garbage\" or \"have you read my script\", it cuts to the matching film lines.",
+      "why": "It makes a dry format tutorial light and fun, and shows many film examples along the way.",
+      "use": "When explaining technical material, use relevant popular clips for rhythm and laughs (mind copyright and fair use)."
+    },
+    {
+      "technique": "Set the rules first, then show them broken",
+      "example": "The first half details each format rule; the second shows Kaufman, Sorkin, Spike Lee and others deliberately breaking them.",
+      "why": "Viewers must grasp the standard to see why breaking it matters, and that breaking it needs a reason.",
+      "use": "When teaching a method, explain the standard practice first, then use masters' exceptions to show its limits."
+    },
+    {
+      "technique": "Defend rules by function, not aesthetics",
+      "example": "Monospaced fonts make length predictable; a page is about a minute; capitalised props help the art department's breakdown.",
+      "why": "Linking seemingly rigid rules to concrete uses is convincing.",
+      "use": "When defending a standard, point out whose problem it solves in the actual workflow."
+    },
+    {
+      "technique": "Use real script pages as evidence",
+      "example": "Showing the A44 scene number in John August's Charlie and the Chocolate Factory and the OMITTED marks in David Koepp's Carlito's Way.",
+      "why": "Real documents are more convincing than description, and show what professional work actually looks like.",
+      "use": "When teaching professional standards, show real working documents, not just diagrams."
+    },
+    {
+      "technique": "End with a punchline",
+      "example": "\"Remember, it all starts with page one.\" Followed by a montage of film characters asking \"have you read my script?\"",
+      "why": "A simple encouragement plus a self-mocking Easter egg leaves a light aftertaste.",
+      "use": "End a tutorial with a short line encouraging action, plus a humorous Easter egg related to the topic."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Master scene script",
+      "en": "Master scene script",
+      "who": "Hollywood screenwriting tradition",
+      "year": "1948–",
+      "field": "Screenwriting",
+      "gist": "The standard script format organised by scene, focused on readability, with no camera directions."
+    },
+    {
+      "name": "Continuity script",
+      "en": "Continuity script",
+      "who": "1920s studio system",
+      "year": "1920s",
+      "field": "Film history",
+      "gist": "A script detailing shots and cuts, used to control costs and shooting time."
+    },
+    {
+      "name": "Scene heading",
+      "en": "Scene heading / slug line",
+      "who": "Script format",
+      "year": "—",
+      "field": "Screenwriting",
+      "gist": "INT./EXT. + location + time, giving a scene's basic information."
+    },
+    {
+      "name": "Pre-lap",
+      "en": "Pre-lap",
+      "who": "Script and editing term",
+      "year": "—",
+      "field": "Filmmaking",
+      "gist": "Sound or dialogue from the next scene is heard before the picture cuts."
+    },
+    {
+      "name": "Shooting script and rainbow script",
+      "en": "Shooting script & rainbow script",
+      "who": "WGA revision standard",
+      "year": "—",
+      "field": "Filmmaking",
+      "gist": "After locking, each round of revised pages is marked in a different colour."
+    },
+    {
+      "name": "Script breakdown",
+      "en": "Script breakdown",
+      "who": "AD workflow",
+      "year": "—",
+      "field": "Filmmaking",
+      "gist": "Estimating time in eighths of a page and marking each scene's elements to plan schedule and budget."
+    },
+    {
+      "name": "One page per minute",
+      "en": "One page per minute",
+      "who": "Script format convention",
+      "year": "—",
+      "field": "Screenwriting",
+      "gist": "In standard format each page is roughly one minute of screen time."
+    },
+    {
+      "name": "Package system",
+      "en": "Package unit system",
+      "who": "Hollywood after the 1948 Paramount case",
+      "year": "1948",
+      "field": "Film history",
+      "gist": "Producers bundle script, actors and key creatives to secure financing."
+    }
+  ]
+}
