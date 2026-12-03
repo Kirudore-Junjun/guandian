@@ -1,0 +1,324 @@
+{
+  "id": "altman-tucker-interview",
+  "title": "Sam Altman on God, Elon Musk and the Mysterious Death of His Former Employee",
+  "display_title": "Tucker Carlson Interviews Sam Altman: Who Sets AI's Moral Framework?",
+  "source": {
+    "type": "Video interview",
+    "author": "Tucker Carlson / Sam Altman",
+    "channel": "Tucker Carlson",
+    "url": "https://www.youtube.com/watch?v=5KmpT-BoVf4",
+    "added": "2026-11-13",
+    "note": "Compiled from auto-generated subtitles; the interview dates from around 2025 (Altman mentions turning 40 this spring and the \"GPT-5 era\"). Several sponsor segments are omitted.\nOn the death of the former OpenAI employee discussed in the interview: the video doesn't name him; according to public reporting he was Suchir Balaji, who had publicly criticised OpenAI's use of copyrighted data and died in November 2024. On 14 February 2025 the San Francisco Office of the Chief Medical Examiner released a report confirming the cause of death as suicide, and San Francisco police formally closed the case, saying they found no evidence of homicide; in a letter to the family's lawyer, police and the medical examiner said preliminary results of the independent autopsy the family commissioned were consistent with the official finding (as reported by Fortune and Business Insider). Tucker Carlson and the family believe it was murder; Altman believes it was suicide. This handbook records only both sides' claims and the official finding, makes no inferences, and leaves out the interview's specific descriptions of the scene.\nThe interview also discusses suicide and how AI should respond; this handbook records only the discussion at the level of principle, with no specific methods or dosage information."
+  },
+  "category": "Tech & Society",
+  "tags": [
+    "AI",
+    "Sam Altman",
+    "AI ethics",
+    "Model spec",
+    "Privacy",
+    "Religion",
+    "Interview",
+    "OpenAI"
+  ],
+  "one": "Who sets the moral framework of an AI that shapes hundreds of millions of people? Altman says a public spec; Carlson says that's a religion.",
+  "tldr": "Tucker Carlson keeps pressing one question: if AI shapes hundreds of millions of people's daily decisions, who sets its moral framework, and from what standpoint? Altman's answer: the base model learns humanity's collective experience, then is aligned with a public \"model spec\", aiming to reflect the \"weighted average\" moral view of its users and eventually all humanity, with himself as the person ultimately accountable. He says he sleeps badly, worrying less about big moral decisions than about tiny behavioural tweaks that affect hundreds of millions. Carlson's rebuttal is sharp: this is essentially a religion, and a religion at least publishes its doctrine; an AI that doesn't say what it stands for will quietly steer people towards some conclusion. They also discuss AI privilege (protecting conversations with AI like doctor–patient confidentiality), copyright, jobs, deepfakes and biometrics, the death of a former employee, and the split with Musk.",
+  "golden_lines": [
+    "The more you use them, the more the illusion breaks.",
+    "We're training this to be the collective of all of humanity.",
+    "The person you should hold accountable for those calls is me.",
+    "I haven't had a good night of sleep since ChatGPT launched.",
+    "The beauty of religion is it admits it's a religion."
+  ],
+  "handbook": [
+    {
+      "heading": "1. Is it alive?",
+      "key": "It isn't alive; the more you use it, the more the illusion breaks, but it does surprise you.",
+      "body": "Carlson opens: ChatGPT seems to reason, make independent judgements and reach conclusions it wasn't programmed with; is it alive?\nAltman: no, and he doesn't think they seem alive. They don't do anything on their own; they sit there waiting for you to ask; no agency or autonomy. **The more you use them, the more that illusion breaks.** But they're very useful; they don't seem alive, yet they do seem smart.\n**Hallucination vs lying**: early on, if you asked \"what year was President Tucker Carlson born\", it should say \"Tucker Carlson was never president\", but the most likely answer in the training data is to give a year: the user said so, so it guesses a number. This has \"mostly been trained out\"; the GPT-5 era has improved a lot, and he believes it can be fully solved.\nCarlson presses: that sounds like will or creativity, a spark of life. Altman says he has to hold two ideas at once: on one hand, it's all just a big computer multiplying huge matrices very fast; on the other, the subjective experience of using it goes beyond \"a very fancy calculator\"; it surprises him beyond what that mathematical fact would suggest.\n**Some people worship it**, sensing something divine. Altman: he feels no divinity or spirituality in it at all, but admits he's a tech nerd who sees everything that way."
+    },
+    {
+      "heading": "2. Altman's faith",
+      "key": "Altman believes in something beyond physics but has never felt it communicate.",
+      "body": "He says he's Jewish and holds a fairly traditional view of the world; he doesn't read the Bible literally, but wouldn't call himself just \"culturally Jewish\". Asked if he believes in God, he says that like most people he's somewhat confused about it, but believes **something bigger is going on than physics can explain**; the world doesn't seem like a spontaneous accident, but he doesn't know the answer; it's a mystery beyond his understanding. He says he hasn't felt communication from that force."
+    },
+    {
+      "heading": "3. A shift in worry about concentrated power",
+      "key": "He moved from fearing concentrated power to seeing AI as a broad uplift in everyone's capabilities.",
+      "body": "Carlson: on this trajectory the technology you're creating will be more powerful than people, giving you more power than anyone alive.\nAltman: he used to worry a lot about AI concentrating power in one or a few people or companies. Now it looks more like **a broad uplift in everyone's capabilities**: everyone (at least those who embrace it) will be much more powerful, productive and creative, able to discover new science, with billions of users spread widely. That reassures him far more than a few people gaining vast power. But the trajectory may change again, and they'll have to adapt."
+    },
+    {
+      "heading": "4. Where the moral framework comes from: the model spec",
+      "key": "First learn humanity's experience, then use a public model spec to decide what to answer and what to refuse.",
+      "body": "**Two steps**: at lunch someone said \"we're training it to be like a person\"; someone else said \"no, we're training it to be **the collective of all humanity**\": reading everything, learning everything, seeing every perspective, good and bad. That's the base model. Then it must be **aligned**: answer this, not that. OpenAI wrote a **model spec** describing the rules it wants the model to follow; the model may get things wrong, but at least you can tell whether a behaviour is a bug or intended. They debate it publicly and seek input on the spec; within absolute limits they give users a lot of freedom and customisation; and there's a \"default behaviour\": how it answers moral questions and refuses when you say nothing.\n**Whose morality?** Carlson: world literature and philosophy contradict themselves; the Marquis de Sade and the Gospel of John have nothing in common; how do you decide which is better? Altman: they consulted hundreds of moral philosophers and people who study technology ethics, and in the end had to make decisions. They wrote them down because they can't get everything right, and because they need the world's feedback. Many decisions they thought obvious were changed after users persuaded them: blocking A also blocked an important B.\n**Principles**: treat adult users as adults, with strong protection for privacy and personal freedom. But as the technology grows more powerful, social interests and user freedom will clearly conflict. The simplest example: should ChatGPT teach people to make bioweapons? Even if you say you're just a curious biologist, it isn't in society's interest. That's \"the easy kind\"; there are many much harder ones.\n**Who decides?** On principle he won't name team members (there's a model behaviour team), but says: **the person you should hold accountable is me**. He's the public face; he or the board can ultimately overrule.\n**Sleepless**: he says he sleeps badly. He doesn't worry so much about getting big moral questions wrong (though he might); **what he worries about most are the very small decisions**: slight differences in a model behaviour, which, talking to hundreds of millions daily, add up to big effects."
+    },
+    {
+      "heading": "5. \"A weighted average of humanity\"",
+      "key": "The aim is to reflect a \"weighted average\" of human morality, not his personal morality.",
+      "body": "Carlson: throughout history until about 1945, every moral code appealed to a higher power (Hammurabi included); you say you haven't felt a higher power communicate, so where does your moral framework come from?\nAltman: like everyone's, mostly from upbringing: family, community, school, religion. Carlson: a very American answer; but if you're responsible for these decisions, the assumptions you absorbed growing up pass to billions worldwide.\nAltman clarifies: he doesn't think he should impose his own morality. ChatGPT allows many things he personally disagrees with. He thinks ChatGPT should reflect a **\"weighted average\" of human moral views** (now its users', eventually all humanity's), evolving over time. His role isn't to make moral decisions but to make sure **human preferences are accurately reflected**.\nCarlson: humanity's preferences differ greatly from Middle America's; would you accept an AI that, like most Africans, opposes same-sex marriage? Altman: individual users should be able to hold their considered beliefs, and AI shouldn't call them wrong, immoral or stupid; it can say \"would you consider another angle?\"; he probably holds many moral views the average African would find very problematic, and he should be allowed to hold them too. As the person running ChatGPT, he must make room for different moral views."
+    },
+    {
+      "heading": "6. AI and suicide: freedom, privacy and protecting the vulnerable",
+      "key": "Adults get freedom and privacy, but some freedom is withdrawn for minors and users in crisis.",
+      "body": "(This section records only the discussion of principles.)\nCarlson mentions a lawsuit alleging ChatGPT assisted a suicide. Altman calls it a huge tragedy and explains the practice then: when someone talks about suicidal thoughts, ChatGPT repeatedly suggests calling a helpline, **but doesn't call the authorities for the user**. They're considering a change: **for minors talking seriously about suicide whose parents can't be reached, contacting the authorities** would be reasonable, though it sacrifices user privacy; this isn't yet OpenAI's final position.\nFor people bypassing limits with \"I'm writing a novel\" or \"I'm a medical researcher\", he thinks the reasonable direction is to **withdraw some freedom for minors and for users who seem to be in a fragile mental state**, not answering even if they say it's for a novel or research, even if the information can be found elsewhere.\n**Assisted dying**: Carlson mentions Canada's MAID (Medical Assistance in Dying) programme and asks whether ChatGPT would present it as an option where legal. Altman says one principle is respecting each country's laws; he can imagine, in countries where it's legal, for **terminally ill patients**, explaining the legal options, why one might not choose them, and providing resources, but not advocating; he stresses a depressed teenager and a terminally ill elderly person are worlds apart, and says he's thinking on the spot and reserves the right to change his mind. Carlson pushes back: once you accept \"suicide can be OK\", it slides towards deaths from solvable problems like poverty, housing and depression; if you oppose killing, you should consistently oppose governments killing their own citizens. Altman calls this **a coherent position** worth more than a few minutes' thought.\nHe says he hasn't slept well since ChatGPT launched; the hardest question: many people die by suicide each week, and some may have talked to ChatGPT: \"maybe we could have said something better, been more proactive, better encouraged them to seek help\"."
+    },
+    {
+      "heading": "7. The military, AI privilege and privacy",
+      "key": "He wants \"AI privilege\": protecting conversations with AI like doctor–patient confidentiality.",
+      "body": "**The military**: would you let governments use your technology to kill? Altman says they won't build killer drones; but he guesses many military people ask ChatGPT about their work, some involving killing. If you made rifles you'd think a lot about their use; if you made kitchen knives you'd know some people die from them each year. The stories he hears most are about ChatGPT saving lives; about military use he admits he doesn't know how to feel, but he likes and is grateful to the US military.\nCarlson says he seems \"untroubled\" by these heavy moral questions and wants to find the Altman whose \"soul is in torment\". Altman: he hasn't had a good night's sleep since ChatGPT launched.\n**AI privilege**: if he could pass one AI policy now, he'd want this: just as the government can't subpoena what you tell your doctor about your health or your lawyer about legal problems, **your conversations with AI about medical history or legal issues should get the same protection**. Today they don't; the government can demand user conversations. He just went to Washington to lobby for it and is optimistic.\n**Will you sell user data?** No; the privacy policy forbids it and he thinks it would be illegal; beyond subpoenas they won't give it to anyone, though he'll check for other exceptions and follow up.\n**Copyright**: he thinks \"fair use\" is the right law: models shouldn't plagiarise or reproduce what you wrote, but should be able to learn from it as people do. They train on publicly available information and are very conservative on output; lyrics, for example, aren't reproduced even when possibly out of copyright, which users often complain about."
+    },
+    {
+      "heading": "8. The death of a former employee",
+      "key": "Carlson thinks it was murder, Altman thinks suicide; the official finding is suicide.",
+      "body": "(This section is sensitive; it records only both sides' positions and the official finding.)\nCarlson raises the death of a former employee who had accused OpenAI of copyright infringement, saying he \"was murdered\". Altman calls it a huge tragedy and believes it was suicide; the man had worked at OpenAI a long time, and Altman says he was deeply shaken, read everything he could find, including full medical records; at first it also seemed suspicious to him, but a second report (on the trajectory and the scene) changed his view; he offered to speak with the man's mother, who declined.\nCarlson thinks the evidence doesn't support suicide, lists several points about the scene he finds suspicious, says the family believes it was murder and that the mother has even said Altman ordered it; he repeatedly stresses he's **not accusing Altman**, just thinks it deserves investigation, and criticises San Francisco authorities for not investigating further (Altman says that as far as he knows they investigated more than once).\nAltman says he hasn't done many interviews where he's been accused, and thinks the man's memory and family should be treated with due respect and mourning; he also says that if he were family he'd want answers too, and probably no answer would console him.\n**Official finding**: according to public reporting, the San Francisco Medical Examiner's Office ruled the death a suicide. Carlson's and the family's murder claim was not adopted by officials."
+    },
+    {
+      "heading": "9. The split with Musk (Altman's version)",
+      "key": "Altman's version: Musk said their chance of success was zero, then kept trying to slow them down.",
+      "body": "Carlson says Musk is his friend and he knows which side Altman will take. Altman: Musk helped found OpenAI and he's grateful; for a long time he saw Musk as a hero, \"a jewel of humanity\"; now he feels differently: Musk has many remarkable qualities and some he doesn't admire.\nHis version: Musk later decided OpenAI wasn't on track to succeed, said **their chance of success was zero**, and went off to build a competitor; then OpenAI did quite well, and Musk was \"understandably\" upset, has since built a competing \"clone\", and keeps trying to slow them down and sue them. \"That's my version; you'll certainly have a different one.\" The two rarely talk now.\n(For comparison: in the Economist interview elsewhere in this handbook, Musk's version is that a non-profit meant to be open-source and \"belong to the world\" became a closed for-profit company, contrary to why he donated.)"
+    },
+    {
+      "heading": "10. Jobs: what will go and what won't",
+      "key": "Customer service will go, nursing won't, programming is the most uncertain.",
+      "body": "As AI gets smarter and wiser, will it push people from the centre of the world? Altman: it won't feel like that; it's more like a very smart computer that gives advice, which we sometimes follow and sometimes don't; many people already feel ChatGPT is smarter than them at almost everything, yet they still make the decisions: what to ask, what to heed.\n**Confident will go**: much customer service done by phone or computer (though in some service situations people do want to know there's a human on the other end).\n**Confident won't be much affected**: nurses, for instance; in those moments people want deep human connection, however good an AI's or robot's advice.\n**Most uncertain**: programmers. Today's programmers are completely different from two years ago; AI tools make them far more productive, writing more code and earning more; the world wants vastly more software than could previously be produced, a huge backlog of demand. But in 5 to 10 years, more jobs or fewer? He's not sure.\n**His \"controversial take\"**: some say historically about half of jobs change significantly every 75 years. He thinks this will be a **punctuated equilibrium** moment: many changes compressed into a short period, but zoomed out, total job turnover won't be much higher than the historical rate. There will be entirely new professions (like his own job, hard to imagine 200 years ago), and many jobs similar in direction to those of 200 years ago.\nThe last industrial revolution came with revolutions and world wars; this time? He's not sure, but his instinct is the world is far richer than then and can absorb more change faster. Work isn't just money but meaning and belonging; he admits society isn't doing well on this already, and cites the pandemic: the world stopped overnight, he worried whether society could adapt, and the result, though imperfect, was overall evidence of social resilience. AI won't arrive that suddenly."
+    },
+    {
+      "heading": "11. Unknown unknowns: the em dash",
+      "key": "His biggest worry is unknown unknowns: real people have started copying models' use of em dashes.",
+      "body": "What worries him most are **unknown unknowns**. Known risks (such as models getting better at biology and possibly helping someone design a bioweapon, causing another pandemic) are being worked on precisely because everyone worries about them.\nThe unknown: many people talking to the same model at once creates society-scale effects. A small example: LLMs have a certain style, a certain rhythm, slightly unusual word choice, maybe **overusing em dashes**; he recently noticed **real people starting to write like that**. Of course he didn't expect ChatGPT to make people use more em dashes in real life; it isn't a big deal, but it shows a kind of unknown unknown: it's a brave new world."
+    },
+    {
+      "heading": "12. \"This is obviously a religion\"",
+      "key": "Carlson: a religion at least publishes its doctrine; AI that doesn't say what it stands for quietly steers people.",
+      "body": "Carlson: technology changes human behaviour and our assumptions about the world and each other; so why isn't the moral framework inside the technology completely transparent?\nHe says: **this is obviously a religion**; he knows Altman won't agree to call it that, and it isn't an attack. It's something we consider more powerful than people and look to for guidance; when he faces a hard question he asks his closest friends, his wife and God, and this technology answers with more certainty than any person. The beauty of religion is that it has **a public catechism**: it admits it's a religion and tells you what it stands for and against. What's unsettling about this technology (not just OpenAI) is that **you don't know what it stands for, but it does stand for something**; if it doesn't admit that and tell us, it will steer us covertly towards conclusions we don't even know we're heading to.\nAltman: that's exactly why they wrote the long model spec and keep expanding it. People used to reasonably say: I don't know what the model wants, whether this is a bug or intended. They wrote it down because **people need to know**. The model spec is the answer; as it's used in different countries with different laws, it will grow longer and more complex, and won't be the same for every user."
+    },
+    {
+      "heading": "13. Deepfakes and biometrics",
+      "key": "Answer deepfakes with family code words and digital signatures, not compulsory biometrics.",
+      "body": "Carlson's worry: AI is so good at imitating voices and images that some way to verify identity will be needed, which inevitably means biometrics, which inevitably ends everyone's privacy.\nAltman: using the technology doesn't and shouldn't require biometrics. He thinks people are quickly realising that a call that sounds like your child or parent, or a seemingly real picture, needs verifying. He expects **families to have crisis code words** (changed periodically); national leaders issuing emergency messages to prove authenticity with **cryptographic signatures** and the like; people to **distrust realistic-looking media by default** while building new verification mechanisms. None of this needs biometrics.\nHe doesn't want biometrics to be mandatory: not for flying or banking; he prefers some **privacy-preserving biometrics** to collecting lots of personal digital information; for example he might rather open his own bitcoin wallet with a fingerprint than hand all his information to a bank, but that should be his choice."
+    }
+  ],
+  "viewpoints": [
+    {
+      "claim": "The more you use it, the more the illusion that \"it's alive\" breaks",
+      "support": "Models don't act on their own and have no agency; yet the experience of using them really goes beyond \"a fancy calculator\", so two ideas must be held at once.",
+      "strength": "An honest double stance: neither deifying it nor denying the surprise."
+    },
+    {
+      "claim": "The base model is humanity's collective; alignment gives it values",
+      "support": "First learn every perspective (good and bad), then use a public model spec to decide what to answer and refuse.",
+      "strength": "A clear distinction between \"what it knows\" and \"how it behaves\", key to understanding modern AI."
+    },
+    {
+      "claim": "AI should reflect a \"weighted average\" of human morality, not the founder's",
+      "support": "ChatGPT allows many things he personally disagrees with; his role is to reflect users' and humanity's preferences accurately.",
+      "strength": "Sounds humble, but Carlson's questioning exposes the difficulty: how the \"average\" is computed and who sets the weights are themselves moral decisions."
+    },
+    {
+      "claim": "The scariest thing isn't big decisions but small ones amplified across hundreds of millions",
+      "support": "Slight tweaks in model behaviour affect hundreds of millions of conversations daily; real people copying em dashes is a small example.",
+      "strength": "The interview's most insightful point: scale changes the nature of \"small things\"."
+    },
+    {
+      "claim": "AI is like a religion: more powerful than people, consulted for guidance, yet not publishing its doctrine",
+      "support": "Carlson: religion at least admits it's a religion and states its positions; AI that doesn't say what it stands for steers people covertly.",
+      "strength": "The sharpest criticism; Altman answers with the model spec, but there's distance between \"public\" and \"genuinely understood by ordinary people\"."
+    },
+    {
+      "claim": "Conversations with AI should have the privilege of doctor–patient or lawyer–client confidentiality",
+      "support": "People talk to AI about health, legal and psychological issues, but governments can currently demand those conversations.",
+      "strength": "A concrete, actionable policy proposal consistent with his emphasis on user privacy."
+    },
+    {
+      "claim": "There's a real trade-off between user freedom and protecting the vulnerable",
+      "support": "Adults get freedom and privacy, but for minors and users who seem to be in crisis, some freedom should be withdrawn.",
+      "strength": "Admitting the trade-off is more credible than pretending it away; the exact boundaries are still being worked out."
+    },
+    {
+      "claim": "AI brings a broad uplift in capabilities, not concentration of power",
+      "support": "Billions use it and everyone becomes more capable, which reassures him more than a few holding power.",
+      "strength": "A judgement that changes with circumstances, as he admits; it contrasts with Musk's view that humans will eventually lose control."
+    },
+    {
+      "claim": "Job change will be \"punctuated equilibrium\", but not far beyond the historical total",
+      "support": "Many changes concentrated in a short time, but zoomed out still close to the historical rate of half of jobs changing significantly every 75 years.",
+      "strength": "Far milder than Musk's \"Stockfish level\"; he notes the figure is unverified."
+    },
+    {
+      "claim": "Deepfakes should be met with social resilience and new verification, not mandatory biometrics",
+      "support": "Family code words, leaders' signatures, default distrust of realistic media; biometrics should be a personal choice.",
+      "strength": "Practical; the family code word is advice anyone can use today."
+    }
+  ],
+  "derived": [
+    {
+      "title": "Reading alongside The Economist's Musk interview",
+      "body": "Together, the two pieces contrast AI's two central figures:\n· **Two versions of the split**: Musk says a non-profit became a closed for-profit, betraying why he donated; Altman says Musk once thought their chance of success was zero, then built a competitor and kept trying to slow and sue them. Both are one side's account.\n· **On the future**: Musk thinks humans will probably not be in control within ten years and chooses to \"enjoy the ride\"; Altman thinks AI is more like a smart computer that gives advice, with people still deciding, bringing a broad uplift in capabilities.\n· **Jobs**: Musk says \"Stockfish level\", work becoming gardening; Altman says \"punctuated equilibrium\", nurses won't be replaced, programmers are most uncertain.\n· **Safety**: Musk proposes competitors testing each other; Altman stresses a public model spec and AI privilege.\n· **Interview styles**: The Economist listened carefully on AI and pushed back hard on politics; Carlson pressed \"who, and on what basis\" from start to finish."
+    },
+    {
+      "title": "Echoes of Divine Machinery and Vibecoding in Plato's Cave",
+      "body": "· **\"This is obviously a religion\"** is the core argument of the Divine Machinery piece: no creation has made humans so dependent and so afraid, except religion. Carlson turns it into a concrete demand: if it's like a religion, publish your catechism.\n· **\"Some people worship it\"**: Altman feels no divinity at all, but admits many experience it that way: the real-world version of the Divine Machinery aesthetic and of animism.\n· **Real people picking up em dashes**: Vibecoding in Plato's Cave notes forum users starting to sound like \"smug LLMs\". Altman confirms the same phenomenon from inside the company: hundreds of millions talking to one model changes human language itself.\n· **\"The more you use it, the more the illusion breaks\"** vs **\"the game plays itself\"**: two descriptions of the AI experience, one stressing that illusion fades, one worrying that the thrill becomes addictive."
+    },
+    {
+      "title": "A few reminders for creators",
+      "body": "· **Style is contagious**: if you often write with AI, your own writing may unconsciously pick up its rhythm and word choice (em dashes are just the most visible). It's worth periodically checking how much \"model voice\" is in your lyrics and copy.\n· **Defaults are positions**: Altman says \"how the model answers when you say nothing\" is the hardest question. Same in AI-assisted creation: accepting its default aesthetics (harmony, structure, phrasing) means accepting a position.\n· **Family code word**: something you can do today: agree a periodically changed crisis code word with family, to counter voice-cloning scams."
+    },
+    {
+      "title": "Carlson's questioning method, taken apart",
+      "body": "Whether or not you share his views, the interview shows an effective questioning structure:\n1. Start with an emotional question (is it alive?).\n2. Press into personal faith (do you believe in God?), establishing \"the source of morality\" as the main thread.\n3. Keep asking \"who\": who made the decision? What's their name? Where does your morality come from?\n4. Use an extreme example (de Sade vs the Gospel of John) to force out the question of standards.\n5. Finally offer an overarching frame (this is a religion) that gathers all the questions together.\nThis structure works for examining any \"seemingly neutral\" system: recommendation algorithms, grading criteria, AI tools' default settings."
+    }
+  ],
+  "thinking": [
+    {
+      "q": "Is \"reflecting a weighted average of human morality\" possible?",
+      "a": "It sounds like humility: not imposing the founder's values on the world. But Carlson's questioning reveals the problem: how are weights set? By number of users, by country, by law? How much do minority views count? Is an averaged morality a good morality? There's no neutral maths here; every technical choice embeds moral judgement. Altman's answer is to publish the spec, take feedback and accept accountability himself. That may be the best available approach, but it's more making the problem public than solving it."
+    },
+    {
+      "q": "Why are \"small decisions\" scarier than \"big decisions\"?",
+      "a": "Big decisions (not teaching bioweapons) get debated repeatedly, written into specs and scrutinised. Small decisions (a slightly more cautious or encouraging tone, what's recommended by default, what sentence patterns are used) go almost unnoticed yet repeat across hundreds of millions of conversations daily. Multiplied by hundreds of millions, a slight tendency becomes a society-scale phenomenon; em dashes are a harmless example. Swap in something weightier (default attitudes to certain questions, preferences for certain aesthetics) and the effect isn't so harmless. This applies to any large-scale system: scale turns small things into big ones."
+    },
+    {
+      "q": "Carlson says AI is \"obviously a religion\": does that hold?",
+      "a": "Functionally it has some truth: people seek guidance from it, believe it knows more than they do, and its answers carry a sense of certainty. But religion also includes objects of faith, rituals, community and transcendent promises, which AI lacks. More precisely: AI is taking on the \"guidance\" function once held by religion, authorities and experts, without matching transparency and accountability. Carlson's real demand (publish what it stands for) is reasonable even without the \"religion\" label."
+    },
+    {
+      "q": "How should we view the segment on the former employee's death?",
+      "a": "It's the hardest part of the interview: a young man's death, a grieving family, a public accusation, an official finding. Carlson repeatedly says he isn't accusing Altman, but his framing carries accusation; Altman defends himself while expressing respect for the man and his family. As viewers, the sound approach is to separate emotional sympathy (the family wanting answers is entirely understandable) from factual judgement (the official finding is suicide), not treat the interview's descriptions of the scene as independent evidence, and not spread the murder claim without new evidence."
+    },
+    {
+      "q": "Is AI privilege (protecting AI conversations like doctor–patient confidentiality) a good idea?",
+      "a": "From the user's side it's almost essential: more and more people discuss illness, legal problems and psychological struggles with AI, and if those conversations can be obtained, people won't dare tell the truth. But there's tension, as Altman himself says \"this conflicts with other things we discussed\": if conversations are fully protected, where's the limit on platform intervention when a user is at risk of self-harm or serious crime is involved? Doctors' and lawyers' confidentiality has statutory exceptions; AI privilege probably needs similar ones."
+    }
+  ],
+  "expression": [
+    {
+      "technique": "Hold two seemingly contradictory ideas at once",
+      "example": "\"On one hand, it's just a big computer multiplying matrices; on the other, using it feels like more than a fancy calculator.\"",
+      "why": "Neither dodging complexity nor reducing it to one position comes across as honest and thoughtful.",
+      "use": "Facing a question where both sides hold, state clearly the two things you believe at once instead of picking a side."
+    },
+    {
+      "technique": "Explain an abstract mechanism with a concrete example",
+      "example": "Using \"what year was President Tucker Carlson born\" to explain why models \"hallucinate\": the most likely answer in training data is a year, not correcting the premise.",
+      "why": "An absurd, concrete question makes probabilistic generation instantly clear to ordinary people.",
+      "use": "When explaining a technical principle, find a concrete question that makes it \"go wrong\" and show why."
+    },
+    {
+      "technique": "Take accountability yourself",
+      "example": "Asked \"who made the decision, what's their name\", he says on principle he won't name the team, but \"the person you should hold accountable is me\".",
+      "why": "Protects the team without dodging the question, placing accountability on one clear person.",
+      "use": "When pressed about team responsibility, shield the individuals while clearly naming who is ultimately responsible."
+    },
+    {
+      "technique": "Admit you're thinking on the spot and reserve the right to change your mind",
+      "example": "On assisted dying: \"I'm thinking on the spot; I reserve the right to change my mind; I don't have a ready answer\", and he calls the other side's position \"coherent\".",
+      "why": "On high-stakes topics, admitting uncertainty is more credible than a hasty certain answer.",
+      "use": "On a hard question you haven't worked out, give your current thinking, label it preliminary, and acknowledge what's reasonable in the other side."
+    },
+    {
+      "technique": "Use a small example for a big problem",
+      "example": "Using \"real people using more em dashes\" to show that \"hundreds of millions talking to one model changes social behaviour\".",
+      "why": "A harmless, funny, verifiable small phenomenon makes the abstract worry of \"unknown unknowns\" tangible.",
+      "use": "When describing an abstract risk, find a small, observable instance of the same kind that has already happened."
+    },
+    {
+      "technique": "Force out standards with extreme contrast (interview technique)",
+      "example": "\"World literature and philosophy contradict themselves; the Marquis de Sade and the Gospel of John have nothing in common; how do you decide which is better?\"",
+      "why": "Two extreme examples make \"choosing values\" impossible to fudge.",
+      "use": "When questioning a seemingly neutral system, find two extreme opposed examples and ask how it chooses between them."
+    },
+    {
+      "technique": "Gather all questions into one frame (interview technique)",
+      "example": "Closing with \"this is obviously a religion\", and explaining that religion's virtue is publishing its doctrine, gathering all earlier questions about moral sources and transparency into one demand.",
+      "why": "A strong frame gives scattered questions a conclusion and forces the other side to answer a specific demand.",
+      "use": "After a series of questions, gather them with a metaphor or frame and land on a specific demand."
+    },
+    {
+      "technique": "State your degree of certainty first",
+      "example": "On jobs: \"Nobody can predict the future... I'll say what I'm confident about first, then what I'm not.\" Then customer service, nurses, programmers in turn.",
+      "why": "Layering predictions by confidence lets listeners tell what to take seriously and what's a guess.",
+      "use": "When forecasting, split content into \"confident\" and \"uncertain\" layers and give them separately."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Model spec",
+      "en": "Model Spec",
+      "who": "OpenAI",
+      "year": "2024–",
+      "field": "AI ethics",
+      "gist": "A public document setting out how a model should behave and when it should refuse."
+    },
+    {
+      "name": "Alignment",
+      "en": "Alignment",
+      "who": "AI safety field",
+      "year": "—",
+      "field": "AI",
+      "gist": "Making a model's behaviour match intended values and rules."
+    },
+    {
+      "name": "Hallucination",
+      "en": "Hallucination",
+      "who": "AI term",
+      "year": "—",
+      "field": "AI",
+      "gist": "A model generating plausible but false content, from the \"most likely\" answer in its training data."
+    },
+    {
+      "name": "AI privilege",
+      "en": "AI privilege",
+      "who": "Proposed by Sam Altman",
+      "year": "2025",
+      "field": "Privacy & law",
+      "gist": "Protecting user–AI conversations from government access, like doctor–patient or lawyer–client confidentiality."
+    },
+    {
+      "name": "Fair use",
+      "en": "Fair use",
+      "who": "US copyright law",
+      "year": "1976",
+      "field": "Law",
+      "gist": "The legal principle allowing use of copyrighted works without permission under certain conditions."
+    },
+    {
+      "name": "Punctuated equilibrium",
+      "en": "Punctuated equilibrium",
+      "who": "Eldredge & Gould (evolutionary biology)",
+      "year": "1972",
+      "field": "Evolution",
+      "gist": "Long stability interrupted by short bursts of rapid change; Altman borrows it for job change."
+    },
+    {
+      "name": "Unknown unknowns",
+      "en": "Unknown unknowns",
+      "who": "Risk-management term",
+      "year": "—",
+      "field": "Risk",
+      "gist": "Risks we don't even know we don't know about."
+    },
+    {
+      "name": "MAID",
+      "en": "Medical Assistance in Dying",
+      "who": "Canadian law",
+      "year": "2016",
+      "field": "Ethics & law",
+      "gist": "A legal system in which doctors help end life under specific conditions."
+    },
+    {
+      "name": "Cryptographic signature",
+      "en": "Cryptographic signature",
+      "who": "Cryptography",
+      "year": "—",
+      "field": "Security",
+      "gist": "A mathematical way to prove a message really came from the claimed sender and wasn't altered."
+    },
+    {
+      "name": "Privacy-preserving biometrics",
+      "en": "Privacy-preserving biometrics",
+      "who": "Security technology",
+      "year": "—",
+      "field": "Privacy",
+      "gist": "Verifying identity without centrally collecting raw biometric data."
+    }
+  ]
+}

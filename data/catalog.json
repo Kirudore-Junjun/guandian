@@ -245,7 +245,8 @@
         "OpenAI"
       ],
       "summary": "AI 的道德框架是谁定的？模型规范、「人类的加权平均」、AI 特权，以及「这显然是一种宗教」。",
-      "one": "会影响几亿人的 AI，它的道德框架是谁定的？Altman 说是公开的规范，Carlson 说那就是一种宗教。"
+      "one": "会影响几亿人的 AI，它的道德框架是谁定的？Altman 说是公开的规范，Carlson 说那就是一种宗教。",
+      "en": true
     },
     {
       "id": "musk-economist-interview",
