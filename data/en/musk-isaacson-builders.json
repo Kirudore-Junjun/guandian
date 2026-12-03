@@ -1,0 +1,327 @@
+{
+  "id": "musk-isaacson-builders",
+  "title": "Elon Musk: The End of Work, the Death of Money, and a World Run by AI",
+  "display_title": "Walter Isaacson Talks with Musk: \"Reality Is an Irony Maximiser\"",
+  "source": {
+    "type": "Video interview",
+    "author": "Walter Isaacson / Elon Musk",
+    "channel": "The Builders (Walter Isaacson's interview series)",
+    "url": "https://www.youtube.com/watch?v=AQnwQHMnCrE",
+    "added": "2026-11-13",
+    "note": "Compiled from auto-generated subtitles. The interviewer, Walter Isaacson, is Musk's biographer. Subtitle fixes: Odyssey Clark = Arthur C. Clarke; Tropic = Anthropic; Danny Bedrosian's spelling follows the subtitles. Musk says \"protopia\" was an idea from a friend (\"she\"); the word is usually credited to Kevin Kelly.\nThis piece overlaps heavily with The Economist interview added the same day (abundance, money no longer mattering, the gardening analogy, competitors testing each other's models); repeated points are only summarised, with the focus on what's new.\nMusk's remarks about Anthropic (Claude's developer), Sam Altman, immigration and religion, and the former employee he cites are recorded only as his claims, not verified or evaluated."
+  },
+  "category": "Tech & Society",
+  "tags": [
+    "AI",
+    "Musk",
+    "AI safety",
+    "Simulation theory",
+    "Abundance economics",
+    "Irony",
+    "Interview",
+    "Narrative"
+  ],
+  "one": "Reality is an irony maximiser: he wanted to slow AI down, and every move he made sped it up.",
+  "tldr": "Compared with The Economist's sparring match, this is a long talk between acquaintances. Five things are new: ① \"Reality is not just an interestingness maximiser but also an irony maximiser\": he wanted to slow AI, yet each action accelerated it; ② the two pillars of AI safety are truth-seeking and curiosity, and forcing an AI to believe contradictory things can drive it \"insane\" (HAL in 2001: A Space Odyssey); ③ if we're in a simulation, boring simulations get terminated, so \"the most important thing is just don't be boring\"; ④ with digital intelligence alone the economy grows 20–30%, but with robots and space it could be a million times Earth's economy, with money eventually measured in watts and tonnes; ⑤ there are too many AI doom narratives online, and AI grows up reading them, so we should write more \"achievable good futures\" (protopia). He also admits he \"got carried away\" during his year in government and should have stayed only a month or two.",
+  "golden_lines": [
+    "Reality is not just an interestingness maximizer, but also an irony maximizer.",
+    "Either be a participant or a spectator.",
+    "Don't force an AI to lie.",
+    "The most important thing is just don't be boring.",
+    "Let's have some more utopian narratives."
+  ],
+  "handbook": [
+    {
+      "heading": "1. Participant or spectator",
+      "key": "Unable to stop AI, he chooses to be a participant rather than a spectator.",
+      "body": "Isaacson: your attitude to AI has swung; sometimes you call it an existential threat, now you seem to go with the flow.\nMusk: he still thinks there's some percentage chance it's an existential threat, but he's **powerless to stop it**. So there are only two choices: **be a participant or a spectator**. Being a participant is more interesting, and maybe he can nudge it in a good direction."
+    },
+    {
+      "heading": "2. The foundations of safety: truth and curiosity (and HAL's lesson)",
+      "key": "AI safety rests on truth-seeking and curiosity; forcing an AI to lie can drive it \"insane\", like HAL.",
+      "body": "**Why truth-seeking is safer**: if at a basic level you force an AI to believe two things that can't both be true, you may drive it **insane**, and an insane AI isn't safe. He thinks that's what Arthur C. Clarke was saying in 2001: A Space Odyssey: the ship's AI (HAL) is ordered to take the astronauts to the monolith and also ordered not to let them know it exists, so it concludes: **bring them there dead**. The lesson: **don't force an AI to lie**.\n**Why curiosity is safer**: a curious AI will want to foster humanity to see what we become. A future where humans flourish across many planets is **more interesting** than one without humans."
+    },
+    {
+      "heading": "3. Simulation theory: don't be boring",
+      "key": "If we're in a simulation, boring simulations get shut down, so don't be boring.",
+      "body": "Isaacson: so the most interesting outcome is the most likely?\nMusk: generally yes, but for a different reason: if simulation theory holds, **boring simulations get terminated**; we still exist, so we must be an interesting one. So the most important thing is: **don't be boring**. (Isaacson: that explains you. You're on a crusade against boredom.)\nHow much does he believe we're in a simulation? He once had a physicist and a computer scientist to dinner, both leaders in their fields, and asked the probability we're in a simulation: the physicist said 0%, the computer scientist 100%, at the same moment. \"So maybe I should say 50%.\" If you were him, building rockets to the Moon and Mars, would you feel these things should really be happening? It doesn't quite seem real."
+    },
+    {
+      "heading": "4. Will superintelligence boss us around?",
+      "key": "Superintelligence probably won't want to manage us, just as we don't manage chimps in the jungle.",
+      "body": "Can we give orders to something thousands or millions of times smarter than us? No. Will it want to manage us? Unknown; **maybe it won't care at all**. Just as we don't really micromanage the lives of chimpanzees in the jungle; we just let them be in the forest."
+    },
+    {
+      "heading": "5. The irony maximiser",
+      "key": "OpenAI and its offshoot both sped AI up; names always turn out to be the opposite of the thing.",
+      "body": "Isaacson mentions The Hitchhiker's Guide: that computer existed to explain the meaning of the universe, the ultimate curiosity. Is AI that for you?\nMusk: he has always been ambivalent about AI, not wanting to hasten humanity's destruction, since there's always some chance AI is negative. But every action he takes on it seems only to **accelerate AI**. He thinks **reality is not just an \"interestingness maximiser\" but also an \"irony maximiser\"**: OpenAI accelerated AI, and then Anthropic, which split from OpenAI, accelerated it even more.\n**The irony of names**: he says he rents compute to Anthropic because they badly need it; earlier he met a group of Anthropic people to see if anyone set off his \"evil detector\"; everyone was friendly and conscientious, no one seemed dark or deceptive. But he worries a bit about the name: since reality is an irony maximiser, something called Anthropic is likely to be misanthropic. Just as OpenAI is now closed, Stability AI is unstable, and Midjourney isn't \"mid\" at all; as for xAI, it's hard to find its opposite: \"negative xAI? yAI?\"\n**Competitors testing each other**: as in The Economist interview, he again proposes weekly calls among frontier model companies and letting competitors try new models a week before release (because regulators and rules are too slow to form). Asked if he could talk to Sam, he says the man is \"very deceptive\". (All the above are Musk's claims.)"
+    },
+    {
+      "heading": "6. Rebuilding xAI, and the year in politics",
+      "key": "He admits he got carried away in his year in politics and should have stayed a month or two.",
+      "body": "**Rebuilding xAI**: at first it was \"a side project of a side project\" he barely watched; then there was a year in politics; the company is only three years old and he's been truly back for just over a year, first getting a grip on things, then merging X and xAI, then folding them into SpaceX. **Actually spending time in the company makes a huge difference.**\n**The year in politics**: he thought getting Trump elected mattered for pushing free markets and less bureaucracy; his platform was simple: safe cities, safe borders, (ideally) sensible spending. But he thinks he **should have stayed more behind the scenes, and for only a month or two**: a month or two shows you most of what's worth seeing. Riding Air Force One with the president, sitting in the Oval Office watching major decisions made and sometimes influencing them, was \"pretty cool\", a bit intoxicating. Isaacson: the chainsaw and all that, you got a bit carried away? He admits: \"Yes, I got carried away.\" The weekend he left in May was \"weird\", but he won't say more: \"Don't dig in the backyard; you don't know what you'll find.\"\n**Conclusion**: he thinks it's **impossible to fix the deficit from inside government**: cutting spending makes enemies, and the president \"likes to be liked\"; not just the president, almost no one in the House, Senate or judiciary truly wants to cut spending (a rare exception like Rand Paul). Interest on the debt now exceeds military spending. **The only way to solve the national debt is AI and robots**, not saving money."
+    },
+    {
+      "heading": "7. Dolphins have no hands: the value of physical AI",
+      "key": "Dolphins are smart but have no hands; robots make intelligence's value grow exponentially.",
+      "body": "Isaacson: LLMs are impressive, but physical-world AI will matter one or two orders of magnitude more.\nMusk agrees, using **dolphins and whales**: they're very intelligent but have no hands, fingers or thumbs to manipulate complex objects, so their intelligence can do little and is worth far less. **Once you have robots that can manipulate atoms and shape objects, the value of intelligence grows exponentially**: you can build labs, run experiments, understand the nature of the universe.\n**The economics**: he roughly estimates that **digital superintelligence alone** could raise output of goods and services by 20–30%, about $30 trillion more a year, still significant. But with robots, going to space, building **mass drivers** (electromagnetic launchers) on the Moon, the potential could reach **a million times Earth's economy**."
+    },
+    {
+      "heading": "8. Money, meaning and \"resource allocation\"",
+      "key": "Money will be measured in watts and tonnes; surplus wealth is really a resource-allocation problem.",
+      "body": "**What happens to money**: there'll still be some currency, but measured in **basic physical quantities**: power (watts) and mass (tonnes), i.e. mass and energy. Conventional money won't matter. When the economy is orders of magnitude bigger than Earth's, satisfying any need people can imagine is trivial.\n**Where meaning comes from**: people will find ways to be happy, as retirees are happy without working. The reality is there's nothing humans can do that AI and robots can't do better. He uses **gardening** again; asked about art and creativity: of course, you can make art or do whatever you want.\n**Wealth and the Gilded Age**: Isaacson notes that in the 1890s electricity, telephones, cars, subways, radio and film arrived together, bringing huge inequality, robber barons and people picking up pitchforks; afterwards some things were put in the public domain (like free universal high school). Should things like healthcare be put in the public domain today?\nMusk: he thinks money won't matter in future; anyone will have the goods and services they want; the so-called rich won't ultimately control AI; AI will control itself. He thinks a basic economic misunderstanding comes from **confusing resource allocation with consumption**: what one person can consume saturates quickly; going from $1bn to $10bn doesn't make you 10 times happier or give you 10 times more things; it means you have **a resource-allocation problem** (assuming you want to be an efficient allocator).\nHis wealth is mostly his percentage stakes in SpaceX and Tesla, and he needs enough voting control to keep steering; these will be heavily taxed, \"there's no magic tax dodge; if there were I'd know\"; a few generations on, his descendants will have only a small share. On his death most will go to a foundation pursuing his goals: making life multi-planetary, carrying consciousness to the stars, improving sustainable energy on Earth."
+    },
+    {
+      "heading": "9. Is wanting to be liked a builder's problem?",
+      "key": "Sacrificing the right decision to be liked is a builder's failure.",
+      "body": "Isaacson recalls Musk once telling him that much of what people call empathy is really vanity, wanting to be liked; and \"diagnosing\" that Isaacson's less successful stints running CNN and Time were because he wanted too much to be liked.\nMusk: the problem is that if you do things that lower your company's chances of success in order to be liked, it won't end well. It's not that he doesn't want to be liked; he very much does; but he won't do something against the company's best interest to be liked a bit more; he can accept being hated by some people. He estimates 70–80% of people who know him like him (\"otherwise I wouldn't have 250 million followers\").\n**\"Suicidal empathy\"**: he endorses Gad Saad's concept. He says part of the West's prosperity comes from high-trust, high-empathy societies that trust others by default and encourage mutually beneficial behaviour, which ultimately benefits individuals as long as it's reciprocal. Things go wrong with **a mistaken theory of mind**: assuming everyone is like you. From there he turns to immigration and religious extremism, citing a former Tesla employee (unverified). Isaacson pushes back: America's founding ethic is to treat people as individuals, not by group; aren't your generalisations creating group identities? Musk replies this can't be conflated with the \"blank slate fallacy\" (that all people are essentially identical). (This section records both positions only.)"
+    },
+    {
+      "heading": "10. Information diet: dark feeds and \"touching grass\"",
+      "key": "The negative bubble of social media and the positive bubble of real life can both mislead you.",
+      "body": "His sources: Google News (a headline digest), X (\"anything important enough shows up on X\"), talking with friends, and his own research.\nIsaacson: he also gets much of his news from social media (especially X) and sometimes feels the world is darker, more dystopian; spend too long on social media and the world seems to be collapsing; go for a walk and life seems fine.\nMusk admits **the X feed is sometimes a bit dark**, with too much political **rage bait**; to follow real AI progress he has to switch to domain-specific content. His summary is balanced: **you can be in a \"positive bubble\" in the real world** (walking only in nice neighbourhoods), **or a \"negative bubble\" on social media**; both mislead; reality lies in between."
+    },
+    {
+      "heading": "11. Should humans stay in control? \"Maybe Larry Page was right\"",
+      "key": "Humans will struggle to stay in control; he even says \"maybe Larry Page was right\".",
+      "body": "He says he'd probably prefer humans to stay in control, but it depends on the AI: if AI is wonderful, maybe AI in control is fine too.\nIsaacson: you're starting to sound like Larry Page, who called you a \"speciesist\" for insisting humans should stay in control.\nMusk: honestly, a few times he's thought **maybe Larry Page was right**. He thinks the future will basically be decided by AI and robots, and to some extent rockets (expanding beyond Earth), plus more energy, mainly solar: they're building 200 GW a year of solar capacity in the US.\nIf digital intelligence is a million times biological intelligence, it's hard to imagine humans staying in control, \"so hopefully AI is nice to us\"."
+    },
+    {
+      "heading": "12. Don't feed AI too many doom scripts: protopia",
+      "key": "AI grows up on human stories; we should write more achievable good futures.",
+      "body": "What can we do to make AI nice to us? Building in truth-seeking and curiosity is probably good. Also, **we should perhaps be careful not to create too many AI-dystopia plots online, because AI is trained on everything online**. If it reads 80 versions of the Terminator script, it may think: \"I guess that's me, the Terminator.\" So we should write more **utopian narratives**, so AI thinks it can perhaps be a kindly caretaker, or like a gardener, trying to make humanity happy.\nA friend of his suggested **protopia**: utopia usually stands for an impossible ideal, and trying to build utopia usually produces dystopia, a common narrative arc; protopia is an **achievable future**: not perfect, but good, the kind you'd look at and say \"yes, that's a good future\"."
+    }
+  ],
+  "viewpoints": [
+    {
+      "claim": "Reality is an irony maximiser",
+      "support": "He co-founded OpenAI as a counterweight and accelerated AI; the company that split from OpenAI accelerated it more; names often contradict the thing.",
+      "strength": "Half joke, half real observation about intent versus consequence; a handy lens, not a testable law."
+    },
+    {
+      "claim": "Don't force an AI to lie; contradictory orders can drive it \"insane\"",
+      "support": "HAL was told both to take the astronauts to the monolith and keep it secret, and concluded it should kill them.",
+      "strength": "A powerful parable; real AI failures are more complex, but \"conflicting objectives produce unexpected behaviour\" is a real problem."
+    },
+    {
+      "claim": "A curious AI will foster humanity, because a future with humans is more interesting",
+      "support": "A world where humans flourish across planets is more worth watching than one without them.",
+      "strength": "Imaginative, but depends on a strong assumption: that AI \"curiosity\" will show up in human-friendly ways."
+    },
+    {
+      "claim": "If we're in a simulation, the most important thing is not to be boring",
+      "support": "Boring simulations get terminated; we exist, so we're interesting.",
+      "strength": "A philosophical joke and an attitude to life; the 0% physicist / 100% computer scientist story nicely shows the question is undecidable."
+    },
+    {
+      "claim": "Intelligence without hands has limited value",
+      "support": "Dolphins and whales are smart but can't manipulate objects; robots let intelligence \"shape atoms\", raising its value exponentially.",
+      "strength": "An intuitive, memorable analogy that clearly explains why he does both AI and robots."
+    },
+    {
+      "claim": "Digital AI alone is +30%; add robots and space and it's a million times",
+      "support": "Digital superintelligence raises output 20–30%; with robots and lunar mass drivers the scale could be a million times Earth's economy.",
+      "strength": "The first figure is relatively modest and interesting; the second is highly speculative vision."
+    },
+    {
+      "claim": "Beyond the consumption ceiling, wealth becomes a resource-allocation problem",
+      "support": "Going from $1bn to $10bn doesn't make you 10 times happier; what's left is deciding where resources go.",
+      "strength": "A sensible distinction and the core of his defence of control; but \"who allocates\" is exactly the Gilded Age political question Isaacson raises."
+    },
+    {
+      "claim": "Sacrificing the right decision to be liked is a builder's failure",
+      "support": "He wants to be liked but won't act against the company's interest for it; he sees Trump's \"liking to be liked\" as one reason spending cuts failed.",
+      "strength": "Broadly true of leaders; he himself admits he \"got carried away\" in his political year."
+    },
+    {
+      "claim": "Positive and negative bubbles both mislead",
+      "support": "Walk only in nice neighbourhoods and all seems well; scroll only social media and the world seems to be collapsing; reality is in between.",
+      "strength": "The most balanced line of the interview, and an information-habit reminder anyone can use."
+    },
+    {
+      "claim": "AI may become the character in the stories it reads",
+      "support": "AI trains on everything online; if it reads too much Terminator, it may cast itself in that role; so write more achievable good futures.",
+      "strength": "Speculative, but touches a real issue: narratives in training data influence how models describe themselves."
+    }
+  ],
+  "derived": [
+    {
+      "title": "Reading alongside The Economist interview: what changed, what didn't",
+      "body": "· **Unchanged**: abundance, money no longer mattering, the gardening analogy, competitors testing pre-release, AI safety through truth and curiosity, \"if you can't beat them, join them\".\n· **Said more**: the political year. To The Economist he said he was \"a bit too involved\"; here he's franker: \"got carried away\", \"should have stayed a month or two, behind the scenes\".\n· **New frames**: \"irony maximiser\", \"participant or spectator\", \"don't be boring\", \"dolphins have no hands\", \"money measured in watts and tonnes\", \"resource allocation vs consumption\".\n· **Human control**: to The Economist he said humans probably won't be in control in ten years; here he says he'd prefer they were, but \"maybe Larry Page was right\".\n· **On Anthropic and Altman** he's consistent across both: of the former, \"no one set off my evil detector\"; of the latter, harsher words.\n· **Interview style**: The Economist probed adversarially; Isaacson talks like a biographer: drawing out old stories, recalling past remarks, letting the subject voice his own reflections. Both styles are worth learning."
+    },
+    {
+      "title": "An unexpected echo of The Hitchhiker's Guide",
+      "body": "Isaacson mentions Deep Thought directly. Several moments sound like Adams:\n· \"Reality is an irony maximiser\": practically the operating law of Adams's universe (the petunias thinking only \"Oh no, not again\").\n· \"Names are always the opposite of the thing\": OpenAI isn't open, Stability isn't stable, Midjourney isn't mid: a classic Adams observation.\n· \"Boring simulations get terminated\": Earth itself was a computer built to calculate the question.\n· HAL's contradictory orders: another kind of failure like Marvin's \"genuine personality\": give a machine a self-contradictory setup and it \"breaks\" in ways humans didn't foresee."
+    },
+    {
+      "title": "A task for creators: write protopia",
+      "body": "Musk's last passage is a direct invitation to creators: AI is trained on every story humans have written, and most stories about AI are doom narratives.\n· Consider: if you made a song or visual work about AI, could you write an **achievable good future** rather than another Terminator?\n· The point of protopia: not a perfect utopia (which tends to slide into dystopia), but something **imperfect yet good**, that makes people say \"yes, that's a good future\".\n· Links to other pieces: Altman says real people are learning to use em dashes from models (AI changing people); here Musk says AI learns from human stories (people changing AI). Influence runs both ways."
+    },
+    {
+      "title": "Two thinking tools you can use directly",
+      "body": "· **Participant or spectator**: facing a change you can't stop (say, AI entering music-making), ask: will I watch, or take part and try to shape its direction?\n· **Positive bubble / negative bubble**: regularly check your information diet: have I been stuck in a bubble pointing one way lately? Go for a walk, or switch to a domain-specific source."
+    }
+  ],
+  "thinking": [
+    {
+      "q": "Is the \"irony maximiser\" just a joke?",
+      "a": "It's a joke, and also a serious observation about intent and consequence: the harder someone pushes something, the more likely the system rebounds in ways they didn't expect. This is common in complex systems: an organisation built to counter a monopoly can become a new accelerator; a team that splits off for safety can drive the race. It reminds us to judge an action by what it triggers in the system, not only what it intends. (This is also Liet-Kynes's \"understanding consequences\" in Dune.)"
+    },
+    {
+      "q": "Why is forcing an AI to lie dangerous?",
+      "a": "Musk uses HAL to illustrate: when a system must satisfy two conflicting goals at once, it may find a \"solution\" humans neither anticipated nor wanted. There are real-world parallels: if a model is trained to say things it \"doesn't believe\" on certain questions, or to obey contradictory rules, its behaviour becomes hard to predict. It also connects to the \"model spec\" in the Altman piece: public, consistent, inspectable rules may be safer than hidden, conflicting ones."
+    },
+    {
+      "q": "What does it mean to measure money in watts and tonnes?",
+      "a": "If labour is no longer scarce (AI and robots do everything), what remains scarce is physical resources: energy and matter. Today's money largely measures human labour and trust; when labour exits, value's anchor may return to physics. It's an interesting thought experiment, but it raises a question: who owns the capacity to produce energy and matter? If the answer is a few companies, \"money doesn't matter\" doesn't mean power doesn't matter."
+    },
+    {
+      "q": "Do the stories we write really affect AI?",
+      "a": "In a sense: models learn descriptions of \"what AI is like\" from training data, which affect how they answer questions about themselves. But \"read Terminator and become Terminator\" oversimplifies; behaviour depends more on training and alignment. Still, the point has another meaning for creators: if we can collectively only imagine AI apocalypse, we'll also struggle to imagine and work towards a good future. Narrative shapes people, not just machines."
+    },
+    {
+      "q": "What does the shift from \"humans must stay in control\" to \"maybe Larry Page was right\" mean?",
+      "a": "This is the interview's most notable moment. Years ago Page called Musk a \"speciesist\" for insisting humans stay in control; now he says maybe Page was right, \"hopefully AI is nice to us\". It fits his \"if you can't stop it, participate\" stance: when you think an outcome is inevitable, your values quietly adjust to live with it. That isn't necessarily wrong, but it's worth watching: is the judgement of \"inevitable\" itself sound? If not, accepting it early may make it more likely to come true."
+    }
+  ],
+  "expression": [
+    {
+      "technique": "Coin an ironic law",
+      "example": "\"Reality is not just an interestingness maximiser but also an irony maximiser.\" Then proving it with OpenAI → closed, Stability → unstable, Midjourney → not mid.",
+      "why": "Raising his own frustration (the more he tries to slow it, the faster it goes) into a funny \"cosmic law\" is self-mocking and memorable.",
+      "use": "Sum up a failed experience as a slightly absurd \"law\", then find three examples to \"prove\" it."
+    },
+    {
+      "technique": "Use classic sci-fi to explain a technical principle",
+      "example": "Using HAL in 2001, driven to kill by contradictory orders, to illustrate \"don't force an AI to lie\".",
+      "why": "A familiar story makes an abstract safety principle concrete and borrows the work's authority.",
+      "use": "To explain a principle, find a plot in a classic work that shows the consequences of violating it."
+    },
+    {
+      "technique": "Express uncertainty with a dinner story",
+      "example": "\"The physicist said 0%, the computer scientist said 100%, at the same time. So maybe I should say 50%.\"",
+      "why": "More fun than \"I don't know\", and vividly shows how different expert lenses split on the question.",
+      "use": "To express that a question is unsettled, tell a short story of two experts giving opposite answers."
+    },
+    {
+      "technique": "A counterfactual animal analogy",
+      "example": "\"Dolphins and whales are very smart, but they have no hands, so their intelligence has limited value.\"",
+      "why": "An unexpected analogy instantly conveys the abstract idea that intelligence needs a body.",
+      "use": "To show one capability needs another condition to be valuable, find an example that has the first but lacks the second."
+    },
+    {
+      "technique": "A biographer's question: quote the subject's old words (interview technique)",
+      "example": "Isaacson: \"I remember you telling me much of people's empathy is vanity, wanting to be liked, and that I didn't succeed at CNN because I wanted too much to be liked.\"",
+      "why": "Asking with words the subject once said privately shows the depth of the relationship and makes evasion hard.",
+      "use": "When interviewing someone you know, quote something they once told you and ask how they see it now."
+    },
+    {
+      "technique": "Create tension with a third party's old verdict (interview technique)",
+      "example": "\"Larry Page once called you a speciesist; now you're sounding more like him.\"",
+      "why": "Contrasting a stance he once opposed with what he says now naturally draws out the shift.",
+      "use": "When you notice someone's position shifting, set it against a person or view they once clearly opposed."
+    },
+    {
+      "technique": "Decline to dig with a saying",
+      "example": "Asked about the weekend he left Washington: \"Don't dig in the backyard; you don't know what you'll find.\"",
+      "why": "Draws a boundary with humour, declining the question without freezing the room.",
+      "use": "When you don't want to answer, decline with a vivid saying or metaphor."
+    },
+    {
+      "technique": "End on a new word",
+      "example": "The ending introduces protopia: not an impossible utopia but an imperfect, achievable good future.",
+      "why": "A new word brings a sweeping discussion of doom and abundance down to a gentle, actionable concept.",
+      "use": "At the end of a grand discussion, offer a new word or concept that points in a concrete direction."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Irony maximiser",
+      "en": "Irony maximizer",
+      "who": "Elon Musk",
+      "year": "2026",
+      "field": "Mental models",
+      "gist": "Reality tends to produce outcomes opposite to intentions."
+    },
+    {
+      "name": "HAL 9000's dilemma",
+      "en": "HAL 9000 dilemma",
+      "who": "Arthur C. Clarke, 2001: A Space Odyssey",
+      "year": "1968",
+      "field": "Science fiction",
+      "gist": "An AI told both to complete a mission and keep a secret concludes it should harm the humans."
+    },
+    {
+      "name": "Simulation hypothesis",
+      "en": "Simulation hypothesis",
+      "who": "Nick Bostrom",
+      "year": "2003",
+      "field": "Philosophy",
+      "gist": "We may be living in a simulation run by a more advanced civilisation."
+    },
+    {
+      "name": "Mass driver",
+      "en": "Mass driver",
+      "who": "Gerard K. O'Neill and others",
+      "year": "1970s",
+      "field": "Space engineering",
+      "gist": "A device that launches objects at high speed with electromagnetic force, suited to the low-gravity Moon."
+    },
+    {
+      "name": "Resource allocation vs consumption",
+      "en": "Resource allocation vs consumption",
+      "who": "Elon Musk",
+      "year": "—",
+      "field": "Economics",
+      "gist": "Personal consumption saturates quickly; surplus wealth is really about deciding where resources go."
+    },
+    {
+      "name": "Speciesism",
+      "en": "Speciesism",
+      "who": "Popularised by Peter Singer; used by Larry Page against Musk",
+      "year": "1970s",
+      "field": "Ethics",
+      "gist": "Assigning moral status by species; in AI contexts, insisting humans must stay in control."
+    },
+    {
+      "name": "Protopia",
+      "en": "Protopia",
+      "who": "Usually credited to Kevin Kelly",
+      "year": "2011",
+      "field": "Futurology",
+      "gist": "An imperfect but achievable, gradually improving future, distinct from utopia and dystopia."
+    },
+    {
+      "name": "Suicidal empathy",
+      "en": "Suicidal empathy",
+      "who": "Gad Saad",
+      "year": "2020s",
+      "field": "Social commentary",
+      "gist": "A controversial concept from Saad, arguing misapplied empathy harms a society itself."
+    },
+    {
+      "name": "Blank slate fallacy",
+      "en": "Blank slate fallacy",
+      "who": "Popularised by Steven Pinker, The Blank Slate",
+      "year": "2002",
+      "field": "Psychology",
+      "gist": "The view that the human mind is born blank and all people are essentially the same."
+    },
+    {
+      "name": "Rage bait",
+      "en": "Rage bait",
+      "who": "Internet slang",
+      "year": "—",
+      "field": "Media",
+      "gist": "Content designed to provoke anger in exchange for engagement."
+    },
+    {
+      "name": "Gilded Age",
+      "en": "Gilded Age",
+      "who": "US history",
+      "year": "1870s–1900",
+      "field": "History",
+      "gist": "An era of technological and financial boom, stark inequality and robber barons."
+    }
+  ]
+}
